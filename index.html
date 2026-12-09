@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Храм Георгия Победоносца в Монино</title>
+    <meta name="description" content="Официальный сайт храма Великомученика Георгия Победоносца в пос. Монино: расписание богослужений, история храма, контакты и реквизиты.">
+    
+    <!-- Шрифты (внешние, Vite их не трогает) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- PWA: файлы лежат в public/, Vite копирует их в корень dist/ -->
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#6e1e1e">
+    <link rel="icon" href="./assets/icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  <script type="module" crossorigin src="./assets/index-D69_zK73.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CZesYrZi.css">
+</head>
+<body>
+    <div id="app" class="app-layout">
+        
+        <!-- ЛЕВАЯ ПАНЕЛЬ (Sidebar) -->
+        <aside id="sidebar-root" class="sidebar"></aside>
+        
+        <!-- ОСНОВНОЙ КОНТЕНТ -->
+        <div class="main-content">
+            
+            <!-- Шапка -->
+            <div id="header-root"></div>
+            
+            <!-- Основные секции -->
+            <main class="container">
+                <div class="top-hero">
+                    <div id="welcome-root"></div>
+                    <div id="azbyka-quote-root"></div>
+                </div>
+                <div id="dashboard-root"></div>
+                <div id="calendar-root"></div>
+                <div id="about-root"></div>
+                <div id="contacts-root"></div>
+            </main>
+            
+            <!-- Подвал -->
+            <div id="footer-root"></div>
+            
+        </div>
+        
+        <!-- Модальные окна -->
+        <div id="modal-root"></div>
+        
+    </div>
+
+    <!-- Главный скрипт (Vite соберёт его в dist/assets/index-*.js) -->
+</body>
+</html>
