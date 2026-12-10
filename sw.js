@@ -17,7 +17,7 @@
 // ВАЖНО: поднимайте APP_VERSION при каждом релизе — это меняет CACHE_NAME
 // и заставляет браузер скачать новую версию вместо старого кэша.
 // Это же значение читает подвал сайта (src/components/Footer/footer.js).
-const APP_VERSION = 'v0.1.9';
+const APP_VERSION = 'v0.2.1';
 
 // Имя кэша
 const CACHE_NAME = `xpam-${APP_VERSION}`;

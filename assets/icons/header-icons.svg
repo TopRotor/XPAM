@@ -14,19 +14,29 @@
         <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
     </symbol>
     
-    <!-- Лампа (для светлой темы) -->
-    <symbol id="icon-lamp" viewBox="0 0 24 24">
-        <path d="M7 12h10l-2-7H9l-2 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-        <path d="M12 12v7" stroke="currentColor" stroke-width="2" />
-        <path d="M8 19h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-        <path d="M12 2v1M4.5 4.5l.7.7M19.5 4.5l-.7.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+    <!-- СВЕТЛАЯ ТЕМА: Настольная лампа (Минимализм) -->
+    <!-- Увеличенная за счет расширения границ внутри viewBox 24x24 -->
+    <symbol id="icon-light" viewBox="0 0 24 24">
+        <!-- Абажур (трапеция) -->
+        <path d="M6 5h12l3 8H3l3-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        <!-- Ножка -->
+        <path d="M12 13v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <!-- База (цилиндр) -->
+        <rect x="8" y="18" width="8" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <!-- Свет (лучики) -->
+        <path d="M9 15l-2 2M15 15l2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
     </symbol>
     
-    <!-- Свеча (для темной темы) -->
-    <symbol id="icon-candle" viewBox="0 0 24 24">
-        <path d="M12 3c-1.5 2-2 3.5-2 5a2 2 0 0 0 4 0c0-1.5-.5-3-2-5z" fill="currentColor" />
-        <path d="M12 8v2" stroke="currentColor" stroke-width="2" />
-        <rect x="9" y="10" width="6" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="2" />
-        <path d="M6 21h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    <!-- ТЕМНАЯ ТЕМА: Строгая свеча -->
+    <!-- Увеличенная за счет расширения границ внутри viewBox 24x24 -->
+    <symbol id="icon-dark" viewBox="0 0 24 24">
+        <!-- Огонь -->
+        <path d="M12 2c-1.2 1.8-2 3-2 4a2 2 0 0 0 4 0c0-1-.8-2.2-2-4z" fill="currentColor" stroke="none" />
+        <!-- Фитиль -->
+        <path d="M12 6v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <!-- Тело свечи -->
+        <rect x="9" y="9" width="6" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <!-- Подсвечник -->
+        <path d="M7 21h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
     </symbol>
 </svg>

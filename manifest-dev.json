@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "Храм Георгия Победоносца (Dev)",
+  "short_name": "Храм (Dev)",
+  "description": "Расписание богослужений, история храма, контакты и реквизиты храма Великомученика Георгия Победоносца в пос. Монино.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf9f6",
+  "theme_color": "#6e1e1e",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
