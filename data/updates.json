@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "showPopup": true,
   "type": "update",
   "title": "Мир вам и благословение!",
-  "message": "календарь",
+  "message": "Добавлены термины и определения из Азбуки веры",
   "buttonText":"Спаси Господи",
   "thanksText": "Храни Господь!"
 }
