@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Храм Георгия Победоносца в Монино</title>
     <meta name="description" content="Храм Георгия Победоносца в Монино — расписание, история, контакты.">
-    
+
     <!-- Шрифты (внешние, Vite их не трогает) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,54 +14,144 @@
     <!-- PWA: файлы лежат в public/, Vite копирует их в корень dist/ -->
     <link rel="manifest" href="./manifest.json">
     <meta name="theme-color" content="#6e1e1e">
-    <!-- SVG-иконка для современных браузеров -->
-    <link rel="icon" href="./assets/favicon-B6Od6vtu.svg" type="image/svg+xml">
-    <!-- Резервная PNG-иконка (по желанию, если оставить старую) -->
+    <link rel="icon" href="./favicon.ico" sizes="any">
+    
+    <link rel="icon" href="./assets/icons/icon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
-  <script type="module" crossorigin src="./assets/index-BsD7yBRn.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-iICH8S1n.css">
+  <script type="module" crossorigin src="./assets/index-rTgy3vCF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B-gPhRP7.css">
 </head>
 <body>
     <div id="app" class="app-layout">
-        
-        <!-- ЛЕВАЯ ПАНЕЛЬ (Sidebar) -->
-        <aside id="sidebar-root" class="sidebar"></aside>
-        
-        <!-- ОСНОВНОЙ КОНТЕНТ -->
-        <div class="main-content">
-            
-            <!-- Шапка -->
-            <div id="header-root"></div>
-            
-            <!-- Основные секции -->
-            <main class="container">
-                <!-- Первый экран: кто мы + духовный акцент -->
-                <div class="top-hero">
-                    <div id="welcome-root"></div>
-                    <div id="azbyka-quote-root"></div>
+
+        <!-- Шапка: на ПК — верхняя навигация, theme toggle -->
+        <div id="header-root"></div>
+
+        <!-- Основные «страницы» (переключаются hash-роутером) -->
+        <main class="page-main">
+
+            <!-- Главная -->
+            <section class="page-view active" id="page-home" data-view="home">
+                <div id="hero-root"></div>
+                <div class="container">
+                    <div class="home-day-layout">
+                        <!-- Ближайшая служба (показывается только на мобильных) -->
+                        <div id="home-nearest-root" class="home-nearest"></div>
+
+                        <!-- Азбука дня: святые слева, цитата/вопрос/термин справа -->
+                        <div class="azbyka-day">
+                           
+                            <div class="azbyka-day-grid">
+                                <div id="azbyka-saints-root" class="azbyka-saints"></div>
+                                <div id="azbyka-quote-root"></div>
+                                <div id="azbyka-question-root"></div>
+                                <div id="azbyka-term-root"></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                
-                <!-- Главное: расписание -->
-                <div id="dashboard-root"></div>
-                <div id="calendar-root"></div>
-                
-                <!-- Познавательная рубрика "Азбука" -->
-                <div id="azbyka-question-root"></div>
-                <div id="azbyka-term-root"></div>
-                
-                <!-- Справочное -->
-                <div id="about-root"></div>
-                <div id="contacts-root"></div>
-            </main>
-            
-            <!-- Подвал -->
-            <div id="footer-root"></div>
-            
-        </div>
-        
+            </section>
+
+            <!-- Расписание -->
+            <section class="page-view" id="page-services" data-view="services">
+                <!-- Компактная шапка: дата + приветствие + заголовок в одном блоке -->
+                <div class="container">
+                    <header class="services-head">
+                        <div id="services-welcome-root" class="services-head-welcome"></div>
+                        <h1 class="services-head-title">Расписание богослужений</h1>
+                        <p class="services-head-lead">Актуальное расписание служб, молебнов и других приходских событий.</p>
+                    </header>
+                </div>
+                <div class="container section">
+                    <div class="services-stack">
+                        <div id="calendar-root"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Календарь (Азбука.ру) временно скрыт: SHOW_AZBYKA_CALENDAR = false
+                 в src/utils/features.js. Разметка сохранена, чтобы легко вернуть раздел. -->
+            <section class="page-view" id="page-calendar" data-view="calendar">
+                <div class="page-hero">
+                    <div class="container">
+                        <div>
+                            <div class="kicker">Православный календарь</div>
+                            <h1>Календарь</h1>
+                        </div>
+                        <p>Церковные праздники, посты, дни памяти святых и чтения дня.</p>
+                    </div>
+                </div>
+                <div class="container section">
+                    <!-- Компактное приветствие для страницы календаря -->
+                    <div id="calendar-welcome-root"></div>
+
+                    <!-- TODO: заменить на собственный календарь, когда получим API-ключ -->
+                    <section class="calendar-embed" aria-labelledby="calendar-embed-title">
+                        <div class="calendar-embed-head">
+                            <div class="kicker">Азбука.ру</div>
+                            <h2 id="calendar-embed-title">Церковный календарь</h2>
+                        </div>
+                        <!-- Сюда компонент CalendarEmbed вставит iframe (srcdoc) -->
+                        <div class="calendar-embed-body" id="azbyka-calendar-embed">
+                            <p class="calendar-embed-loader">Загрузка календаря…</p>
+                        </div>
+                        <p class="calendar-embed-note">
+                            Если календарь не отображается —
+                            <a href="https://azbyka.ru/days/calendar" target="_blank" rel="noopener">откройте его на Азбуке.ру →</a>
+                        </p>
+                    </section>
+
+                    <!-- Старый компонент календаря временно скрыт.
+                         Вернуть: раскомментировать строку ниже и убрать .calendar-embed.
+                    -->
+                    <!-- <div id="orthodox-calendar-root"></div> -->
+                </div>
+            </section>
+
+            <!-- Храм: справка о приходе + хаб разделов -->
+            <section class="page-view" id="page-church" data-view="church">
+                <div class="container section">
+                    <!-- Вводный блок «О храме» (наполняется в churchIntro.js) -->
+                    <div class="church-intro" id="church-intro"></div>
+                    <!-- Хаб разделов «Храма» (наполняется в churchHub.js) -->
+                    <div id="church-root"></div>
+                </div>
+            </section>
+
+            <!-- Галерея (наполняется в Gallery/gallery.js) -->
+            <section class="page-view" id="page-gallery" data-view="gallery">
+                <div class="container section">
+                    <div id="gallery-root"></div>
+                </div>
+            </section>
+
+            <!-- Контакты -->
+            <section class="page-view" id="page-contacts" data-view="contacts">
+                <div class="page-hero">
+                    <div class="container">
+                        <div>
+                            <div class="kicker">Мы рядом</div>
+                            <h1>Контакты</h1>
+                        </div>
+                        <p>Адрес храма, способы связи, маршрут и реквизиты.</p>
+                    </div>
+                </div>
+                <div class="container section">
+                    <div id="contacts-root"></div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Подвал -->
+        <div id="footer-root"></div>
+
+        <!-- Нижняя мобильная навигация -->
+        <div id="mobile-nav-root"></div>
+
         <!-- Модальные окна -->
         <div id="modal-root"></div>
-        
+
     </div>
 
     <!-- Главный скрипт (Vite соберёт его в dist/assets/index-*.js) -->

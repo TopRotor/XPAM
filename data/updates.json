@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
-  "showPopup": true,
+  "version": "0.2.9",
+  "showPopup": false,
   "type": "update",
-  "title": "Мир вам и благословение!",
-  "message": "Добавлены термины и определения из Азбуки веры",
-  "buttonText":"Спаси Господи",
-  "thanksText": "Храни Господь!"
+  "title": "Обновление сайта",
+  "message": "",
+  "buttonText": "Понятно",
+  "thanksText": ""
 }

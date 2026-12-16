@@ -1,0 +1,132 @@
+{
+  "images": [
+    {
+      "id": "exterior/about/exterior/church.jpg",
+      "src": "./images/about/exterior/church.jpg",
+      "title": "",
+      "alt": "Храм снаружи — фото 1",
+      "category": "exterior",
+      "categoryLabel": "Храм снаружи"
+    },
+    {
+      "id": "exterior/about/exterior/Xram2.jpg",
+      "src": "./images/about/exterior/Xram2.jpg",
+      "title": "",
+      "alt": "Храм снаружи — фото 2",
+      "category": "exterior",
+      "categoryLabel": "Храм снаружи"
+    },
+    {
+      "id": "exterior/about/exterior/Xram3.jpg",
+      "src": "./images/about/exterior/Xram3.jpg",
+      "title": "",
+      "alt": "Храм снаружи — фото 3",
+      "category": "exterior",
+      "categoryLabel": "Храм снаружи"
+    },
+    {
+      "id": "exterior/about/exterior/Xram4.jpg",
+      "src": "./images/about/exterior/Xram4.jpg",
+      "title": "",
+      "alt": "Храм снаружи — фото 4",
+      "category": "exterior",
+      "categoryLabel": "Храм снаружи"
+    },
+    {
+      "id": "exterior/about/exterior/Xram5.jpg",
+      "src": "./images/about/exterior/Xram5.jpg",
+      "title": "",
+      "alt": "Храм снаружи — фото 5",
+      "category": "exterior",
+      "categoryLabel": "Храм снаружи"
+    },
+    {
+      "id": "exterior/about/exterior/Xram6.jpg",
+      "src": "./images/about/exterior/Xram6.jpg",
+      "title": "",
+      "alt": "Храм снаружи — фото 6",
+      "category": "exterior",
+      "categoryLabel": "Храм снаружи"
+    },
+    {
+      "id": "interior/about/interior/Xram_into1.jpg",
+      "src": "./images/about/interior/Xram_into1.jpg",
+      "title": "",
+      "alt": "Храм внутри — фото 1",
+      "category": "interior",
+      "categoryLabel": "Храм внутри"
+    },
+    {
+      "id": "interior/about/interior/Xram_into2.jpg",
+      "src": "./images/about/interior/Xram_into2.jpg",
+      "title": "",
+      "alt": "Храм внутри — фото 2",
+      "category": "interior",
+      "categoryLabel": "Храм внутри"
+    },
+    {
+      "id": "interior/about/interior/Xram_into3.jpg",
+      "src": "./images/about/interior/Xram_into3.jpg",
+      "title": "",
+      "alt": "Храм внутри — фото 3",
+      "category": "interior",
+      "categoryLabel": "Храм внутри"
+    },
+    {
+      "id": "interior/about/interior/Xram_into4.jpg",
+      "src": "./images/about/interior/Xram_into4.jpg",
+      "title": "",
+      "alt": "Храм внутри — фото 4",
+      "category": "interior",
+      "categoryLabel": "Храм внутри"
+    },
+    {
+      "id": "interior/about/interior/Xram_into5.jpg",
+      "src": "./images/about/interior/Xram_into5.jpg",
+      "title": "",
+      "alt": "Храм внутри — фото 5",
+      "category": "interior",
+      "categoryLabel": "Храм внутри"
+    },
+    {
+      "id": "history/about/history/period-0.jpg",
+      "src": "./images/about/history/period-0.jpg",
+      "title": "",
+      "alt": "История — фото 1",
+      "category": "history",
+      "categoryLabel": "История"
+    },
+    {
+      "id": "history/about/history/Period-1_1.jpg",
+      "src": "./images/about/history/Period-1_1.jpg",
+      "title": "",
+      "alt": "История — фото 2",
+      "category": "history",
+      "categoryLabel": "История"
+    },
+    {
+      "id": "history/about/history/period-1.jpg",
+      "src": "./images/about/history/period-1.jpg",
+      "title": "",
+      "alt": "История — фото 3",
+      "category": "history",
+      "categoryLabel": "История"
+    },
+    {
+      "id": "history/about/history/period-2.jpg",
+      "src": "./images/about/history/period-2.jpg",
+      "title": "",
+      "alt": "История — фото 4",
+      "category": "history",
+      "categoryLabel": "История"
+    },
+    {
+      "id": "history/about/history/period-3.jpg",
+      "src": "./images/about/history/period-3.jpg",
+      "title": "",
+      "alt": "История — фото 5",
+      "category": "history",
+      "categoryLabel": "История"
+    }
+  ]
+}
