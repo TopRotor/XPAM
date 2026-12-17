@@ -11,6 +11,20 @@
   "social": {
     "vk": "https://vk.com/hrammonino"
   },
+  "virtual_tour": {
+    "title": "Виртуальный 3D-тур",
+    "description": "Посмотрите храм и территорию изнутри — панорамы Google Maps.",
+    "links": [
+      {
+        "label": "Территория",
+        "url": "https://www.google.com/maps/place/%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C+%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D1%8F+%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE%D1%81%D1%86%D0%B0+%D0%B2+%D0%9C%D0%BE%D0%BD%D0%B8%D0%BD%D0%BE/@55.8290535,38.2013752,3a,75y,120.39h,83.16t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgICMotDakQE!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAOkcUvNqGbyeNlJ42TjqH6hMGxABeCAredXjtIg-QiEn7nqYD_BO-myMfBVV603knssF09O4_y_29RiAoVQefXtNuCXsL_ht-UzN79iXxqpAEo8VkacEaldFkGFtY9yQlLE-6aiOFu39ag%3Dw900-h600-k-no-pi6.8426820854340775-ya353.3870855589441-ro0-fo100!7i8704!8i4352!4m9!3m8!1s0x414ad04f8c47d549:0xbce8dadf838a80fd!8m2!3d55.8288366!4d38.2017303!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11_r3rw7y?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
+      },
+      {
+        "label": "Вход с парковки",
+        "url": "https://www.google.com/maps/place/%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C+%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D1%8F+%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE%D1%81%D1%86%D0%B0+%D0%B2+%D0%9C%D0%BE%D0%BD%D0%B8%D0%BD%D0%BE/@55.8290768,38.2018464,145a,75y,208.6h,80.75t/data=!3m7!1e1!3m5!1skpzFxkcsHFPNzBlj_qP2fA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D9.249587697662932%26panoid%3DkpzFxkcsHFPNzBlj_qP2fA%26yaw%3D208.60444339224128!7i13312!8i6656!4m9!3m8!1s0x414ad04f8c47d549:0xbce8dadf838a80fd!8m2!3d55.8288366!4d38.2017303!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11_r3rw7y?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
+      }
+    ]
+  },
   "directions": "По Горьковскому шоссе из Москвы до поворота на Монино (примерно 27 км от МКАД). Доезжаете до ж/д моста. Перед мостом поворот налево вдоль железнодорожного полотна метров 900, въезд в городок налево. Ехать всё время по главной дороге до указателя «Георгиевская церковь» (налево).",
   "requisites": {
     "organization": "Местная религиозная организация православный приход Георгиевского храма пос. Монино Щелковского района Московской области Московской епархии Русской православной Церкви",
