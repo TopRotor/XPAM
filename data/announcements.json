@@ -1,14 +1,14 @@
 {
   "announcements": [
     {
-      "id": "example-announcement",
-      "enabled": false,
+      "id": "no-service-2026-12-25",
+      "enabled": true,
       "type": "announcement",
-      "title": "Пример важного объявления",
-      "message": "Это шаблон. Поставьте \"enabled\": true, чтобы объявление показалось при входе. Поле \"until\" (YYYY-MM-DD) задаёт дату окончания показа.",
+      "title": "25 декабря",
+      "message": "Дорогие братья и сёстры! Богослужения 25 декабря не будет.",
       "buttonText": "Понятно",
       "thanksText": "",
-      "until": ""
+      "until": "2026-12-25"
     }
   ]
 }
