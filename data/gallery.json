@@ -54,7 +54,8 @@
       "title": "",
       "alt": "Богослужения — фото 7",
       "category": "services",
-      "categoryLabel": "Богослужения"
+      "categoryLabel": "Богослужения",
+      "cover": 1
     },
     {
       "id": "services/services/wrgZ3j__64U.jpg",
@@ -65,12 +66,21 @@
       "categoryLabel": "Богослужения"
     },
     {
+      "id": "services/services/Xram_into5.jpg",
+      "src": "./images/services/Xram_into5.jpg",
+      "title": "",
+      "alt": "Богослужения — фото 9",
+      "category": "services",
+      "categoryLabel": "Богослужения"
+    },
+    {
       "id": "exterior/about/exterior/church.jpg",
       "src": "./images/about/exterior/church.jpg",
       "title": "",
       "alt": "Храм снаружи — фото 1",
       "category": "exterior",
-      "categoryLabel": "Храм снаружи"
+      "categoryLabel": "Храм снаружи",
+      "cover": 1
     },
     {
       "id": "exterior/about/exterior/sAiXOIP3gq8.jpg",
@@ -198,15 +208,8 @@
       "title": "",
       "alt": "Храм внутри — фото 9",
       "category": "interior",
-      "categoryLabel": "Храм внутри"
-    },
-    {
-      "id": "interior/about/interior/Xram_into5.jpg",
-      "src": "./images/about/interior/Xram_into5.jpg",
-      "title": "",
-      "alt": "Храм внутри — фото 10",
-      "category": "interior",
-      "categoryLabel": "Храм внутри"
+      "categoryLabel": "Храм внутри",
+      "cover": 1
     },
     {
       "id": "history/about/history/period-0.jpg",
@@ -214,7 +217,8 @@
       "title": "",
       "alt": "История храма — фото 1",
       "category": "history",
-      "categoryLabel": "История храма"
+      "categoryLabel": "История храма",
+      "cover": 1
     },
     {
       "id": "history/about/history/Period-1_1.jpg",
