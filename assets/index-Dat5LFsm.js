@@ -94,7 +94,7 @@
                 <div class="eyebrow">${er}<span>Русская православная церковь</span></div>
                 <h1 data-fit-title>Храм Георгия<br>Победоносца</h1>
                 <p class="hero-lead">Место молитвы, духовной поддержки и встречи с Богом</p>
-                <div class="hero-location">⌖ Московская область · рабочий посёлок Монино</div>
+                <div class="hero-location">⌖ Московская область · п.г.т. Монино</div>
                 <a class="pill-button" href="#about">Познакомиться с храмом <span>→</span></a>
 
                 ${a?`
