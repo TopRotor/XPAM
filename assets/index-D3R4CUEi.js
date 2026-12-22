@@ -94,7 +94,7 @@
                 <div class="eyebrow">${er}<span>Русская православная церковь</span></div>
                 <h1 data-fit-title>Храм Георгия<br>Победоносца</h1>
                 <p class="hero-lead">Место молитвы, духовной поддержки и встречи с Богом</p>
-                <div class="hero-location">⌖ Московская область · п.г.т. Монино</div>
+                <div class="hero-location">⌖ Московская область · пгт Монино</div>
                 <a class="pill-button" href="#about">Познакомиться с храмом <span>→</span></a>
 
                 ${a?`
@@ -243,7 +243,7 @@
                 <div class="footer-grid">
                     <div class="footer-brand-col">
                         <div class="footer-brand">Храм Георгия<br>Победоносца</div>
-                        <p>Русская православная церковь<br>рп Монино</p>
+                        <p>Русская православная церковь<br>пгт Монино</p>
                     </div>
 
                     <div>
@@ -258,7 +258,7 @@
 
                     <div>
                         <div class="footer-title">Контакты</div>
-                        <p>рп Монино, ул. Генерала Ковачевича, 19А<br>8 (496) 253-45-25<br>al-bukov@mail.ru</p>
+                        <p>пгт Монино, ул. Генерала Ковачевича, 19А<br>8 (496) 253-45-25<br>al-bukov@mail.ru</p>
                         <a class="footer-vk" href="https://vk.com/hrammonino" target="_blank" rel="noopener noreferrer" aria-label="Храм Георгия Победоносца во ВКонтакте">
                             <span class="footer-vk-icon" data-footer-vk></span>
                             <span>ВКонтакте</span>
@@ -276,7 +276,7 @@
                 </div>
 
                 <div class="footer-bottom">
-                    <span>&copy; ${new Date().getFullYear()} Храм Георгия Победоносца, рп Монино</span>
+                    <span>&copy; ${new Date().getFullYear()} Храм Георгия Победоносца, пгт Монино</span>
                     <span class="footer-meta-links">
                         <span>Версия: ${n}</span>
                         <a href="${i}">Обратная связь</a>
