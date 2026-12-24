@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-25",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-12",
+  "movable": {
+    "week": 30,
+    "day": 5,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfca7",
+      "name": "Преподобнаго отца нашего Спиридона чудотворца, епископа Тримифийскаго.",
+      "sign": "SIX_STICHERA",
+      "signConditional": false
+    },
+    "secondary": []
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc33e",
+    "alias": null,
+    "name": "Пяток тридцатой седмицы по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 5,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "kathisma1",
+        "title": "По первой кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Отрывок 105",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "ce6fb1f9ebcef775f53257ef",
+              "alias": "tolkovoe-evangelie-ot-luki-105",
+              "name": "Отрывок 105 — «Рече же, молю тя»",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6a830695bf9411b8a617d148",
+              "bookIndex": 105,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.306Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song3",
+        "title": "По третьей песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6afe1eb1c5e3fd3fe4b0629a",
+              "alias": "tolkovyy-apostol-pavlovy-077",
+              "name": "Послание к Ефесянам — чтение 77",
+              "description": "Рядовое чтение Толкового Апостола · Еф. 1:18–2:10 · Завершающее зачало 220А",
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "63e0a18f61c39059532d1f2e",
+              "bookIndex": 1198,
+              "dneslovId": null,
+              "updatedAt": "2026-11-18T21:54:53.086Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "65857a63ae4f563c74e3443d",
+              "alias": "prolog-12-12-spiridon",
+              "name": "Ме́сяца того́же, в 12. Па́мять и́же во святы́х отца́ на́шего и чудотво́рца Спиридо́на епи́скопа Ки́прскаго (Тримифу́нтскаго)",
+              "description": "Житийное описание Спиридона Тримифунтского на 12 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 120,
+              "dneslovId": "1086",
+              "updatedAt": "2025-01-15T15:28:58.452Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676a6b3610bb35f948351431",
+              "alias": "prolog-12-12-alexandr",
+              "name": "В то́йже день па́мять и́же во святы́х отца́ на́шего Алекса́ндра епи́скопа Иерусали́мскаго",
+              "description": "Житийное описание святого священномученика Александра Иерусалимского на 12 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 121,
+              "dneslovId": "4293",
+              "updatedAt": "2025-01-15T15:28:02.712Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676b2a946ca6e5a7907065bd",
+              "alias": "prolog-12-12-razumnik",
+              "name": "В то́йже день свята́го му́ченика Разу́мника",
+              "description": "Житийное описание святого мученика Разумника (Синезия) на 12 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 122,
+              "dneslovId": "8401",
+              "updatedAt": "2024-12-24T21:42:50.954Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "658582c3ae4f563c74e3443f",
+              "alias": "prolog-12-12-o-dvoju-oselniku",
+              "name": "В то́йже день сло́во о двою́ оше́льнику, при́сною бра́ту, я́же в ски́те Го́сподеви угоди́вша, спасо́стася",
+              "description": "О двух отшельниках, единоутробных братьях, которые в ските спаслись, угодив Господу",
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 128,
+              "dneslovId": null,
+              "updatedAt": "2024-12-24T08:08:24.071Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-25",
+              "lectionaryWeek": 30
+            },
+            "cite": null,
+            "description": "Евр. 327",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f779",
+              "source": "apostle",
+              "bookSlug": "evreyam",
+              "number": 327,
+              "variant": null,
+              "label": "Евр. 327",
+              "ranges": [
+                {
+                  "chapterFrom": 11,
+                  "verseFrom": 8,
+                  "chapterTo": 11,
+                  "verseTo": 8
+                },
+                {
+                  "chapterFrom": 11,
+                  "verseFrom": 11,
+                  "chapterTo": 11,
+                  "verseTo": 16
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82069f0ee48daf61f4b269",
+              "textName": "К Евреям",
+              "textAlias": "biblia-cs-evreyam-76",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82069f0ee48daf61f4b342",
+                  "chapter": 11,
+                  "verse": 8,
+                  "content": "[Заⷱ҇ 327] Вѣ́рою зово́мъ а҆враа́мъ послꙋ́ша и҆зы́ти на мѣ́сто, є҆́же хотѧ́ше прїѧ́ти въ наслѣ́дїе, и҆ и҆зы́де не вѣ́дый, ка́мѡ грѧде́тъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b345",
+                  "chapter": 11,
+                  "verse": 11,
+                  "content": "Вѣ́рою и҆ сама̀ са́рра непло́ды си́лꙋ во ᲂу҆держа́нїе сѣ́мене прїѧ́тъ и҆ па́че вре́мене во́зраста родѝ, поне́же вѣ́рна непщева̀ ѡ҆бѣтова́вшаго."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b346",
+                  "chapter": 11,
+                  "verse": 12,
+                  "content": "Тѣ́мже и҆ ѿ є҆ди́нагѡ роди́шасѧ, да є҆щѐ ᲂу҆мерщвле́ннагѡ, ꙗ҆́коже ѕвѣ́зды небє́сныѧ мно́жествомъ и҆ ꙗ҆́кѡ песо́къ вскра́й мо́рѧ безчи́сленный."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b347",
+                  "chapter": 11,
+                  "verse": 13,
+                  "content": "По вѣ́рѣ ᲂу҆мро́ша сі́и всѝ, не прїе́мше ѡ҆бѣтова́нїй, но и҆здале́ча ви́дѣвше ѧ҆̀, и҆ цѣлова́вше, и҆ и҆сповѣ́давше, ꙗ҆́кѡ стра́ннїи и҆ прише́льцы сꙋ́ть на землѝ:"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b348",
+                  "chapter": 11,
+                  "verse": 14,
+                  "content": "и҆́бо такѡва́ѧ глаго́лющїи ꙗ҆влѧ́ютсѧ, ꙗ҆́кѡ ѻ҆те́чествїѧ взыскꙋ́ютъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b349",
+                  "chapter": 11,
+                  "verse": 15,
+                  "content": "И҆ а҆́ще бы ᲂу҆́бѡ ѻ҆́но по́мнили, и҆з̾ негѡ́же и҆зыдо́ша, и҆мѣ́ли бы вре́мѧ возврати́тисѧ:"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b34a",
+                  "chapter": 11,
+                  "verse": 16,
+                  "content": "нн҃ѣ же лꙋ́чшагѡ жела́ютъ, си́рѣчь нбⷭ҇нагѡ: тѣ́мже не стыди́тсѧ си́ми бг҃ъ, бг҃ъ нарица́тисѧ и҆́хъ: ᲂу҆гото́ва бо и҆̀мъ гра́дъ."
+                }
+              ]
+            }
+          },
+          {
+            "readingAssignment": {
+              "kind": "saint",
+              "date": "2026-12-25",
+              "title": "Прп. отца нашего Спиридона чудотворца, епископа Тримифийскаго",
+              "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/apostol-bogosluzhebnyj-grazhdanskim-shriftom-s-udarenijami/",
+              "memoryId": "mineya-12-12-1"
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "apostle",
+              "bookSlug": "evreyam",
+              "number": 335,
+              "variant": null,
+              "label": "Евр 335",
+              "ranges": [
+                {
+                  "chapterFrom": 13,
+                  "chapterTo": 13,
+                  "verseFrom": 17,
+                  "verseTo": 21
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82069f0ee48daf61f4b269",
+              "textName": "К Евреям",
+              "textAlias": "biblia-cs-evreyam-76",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82069f0ee48daf61f4b390",
+                  "chapter": 13,
+                  "verse": 17,
+                  "content": "[Заⷱ҇ 335] Повинꙋ́йтесѧ наста́вникѡмъ ва́шымъ и҆ покарѧ́йтесѧ: ті́и бо бдѧ́тъ ѡ҆ дꙋша́хъ ва́шихъ, ꙗ҆́кѡ сло́во возда́ти хотѧ́ще: да съ ра́достїю сїѐ творѧ́тъ, а҆ не воздыха́юще, нѣ́сть бо поле́зно ва́мъ сїѐ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b391",
+                  "chapter": 13,
+                  "verse": 18,
+                  "content": "Моли́тесѧ ѡ҆ на́съ: ᲂу҆пова́емъ бо, ꙗ҆́кѡ добрꙋ̀ со́вѣсть и҆́мамы, во всѣ́хъ до́брѣ хотѧ́ще жи́ти."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b392",
+                  "chapter": 13,
+                  "verse": 19,
+                  "content": "Ли́шше же молю̀, сїѐ твори́те, да вско́рѣ ᲂу҆стро́юсѧ ва́мъ {возвращꙋ́сѧ къ ва́мъ}."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b393",
+                  "chapter": 13,
+                  "verse": 20,
+                  "content": "Бг҃ъ же ми́ра, возведы́й и҆з̾ ме́ртвыхъ па́стырѧ ѻ҆вца́мъ вели́каго кро́вїю завѣ́та вѣ́чнагѡ, гдⷭ҇а на́шего і҆и҃са хрⷭ҇та̀,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b394",
+                  "chapter": 13,
+                  "verse": 21,
+                  "content": "да соверши́тъ вы̀ во всѧ́цѣмъ дѣ́лѣ бл҃зѣ, сотвори́ти во́лю є҆гѡ̀, творѧ̀ въ ва́съ бл҃гоꙋго́дное пред̾ ни́мъ і҆и҃съ хрⷭ҇то́мъ: є҆мꙋ́же сла́ва во вѣ́ки вѣкѡ́въ. А҆ми́нь."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-25",
+              "lectionaryWeek": 29
+            },
+            "cite": null,
+            "description": "Лк. 108А",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f5b2",
+              "source": "gospel",
+              "bookSlug": "luki",
+              "number": 108,
+              "variant": "А",
+              "label": "Лк. 108А",
+              "ranges": [
+                {
+                  "chapterFrom": 21,
+                  "verseFrom": 37,
+                  "chapterTo": 22,
+                  "verseTo": 8
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205e30ee48daf61f49cd7",
+              "textName": "От Луки",
+              "textAlias": "biblia-cs-luki-53",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205e30ee48daf61f4a0a1",
+                  "chapter": 21,
+                  "verse": 37,
+                  "content": "[Заⷱ҇ 108] Бѣ́ же во дни̑ во це́ркви ᲂу҆чѧ̀: но́щїю же и҆сходѧ̀ водворѧ́шесѧ въ горѣ̀ нарица́емѣй є҆леѡ́нъ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a2",
+                  "chapter": 21,
+                  "verse": 38,
+                  "content": "И҆ всѝ лю́дїе и҆з̾ ᲂу҆́тра прихожда́хꙋ къ немꙋ̀ во це́рковь послꙋ́шати є҆го̀."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a3",
+                  "chapter": 22,
+                  "verse": 1,
+                  "content": "Приближа́шесѧ же пра́здникъ ѡ҆прѣснѡ́къ, глаго́лемый па́сха:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a4",
+                  "chapter": 22,
+                  "verse": 2,
+                  "content": "и҆ и҆ска́хꙋ а҆рхїере́є и҆ кни́жницы, ка́кѡ бы ᲂу҆би́ли є҆го̀: боѧ́хꙋсѧ бо люді́й."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a5",
+                  "chapter": 22,
+                  "verse": 3,
+                  "content": "Вни́де же сатана̀ во і҆ꙋ́дꙋ нарица́емаго і҆скарїѡ́тъ, сꙋ́ща ѿ числа̀ ѻ҆боюна́десѧте,"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a6",
+                  "chapter": 22,
+                  "verse": 4,
+                  "content": "и҆ ше́дъ глаго́ла а҆рхїере́ѡмъ и҆ воево́дамъ, ка́кѡ є҆го̀ преда́стъ и҆̀мъ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a7",
+                  "chapter": 22,
+                  "verse": 5,
+                  "content": "И҆ возра́довашасѧ и҆ совѣща́ша є҆мꙋ̀ сре́бреники да́ти:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a8",
+                  "chapter": 22,
+                  "verse": 6,
+                  "content": "и҆ и҆сповѣ́да {ѡ҆бѣща́сѧ} и҆ и҆ска́ше ᲂу҆до́бна вре́мене, да преда́стъ є҆го̀ и҆̀мъ без̾ наро́да."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0a9",
+                  "chapter": 22,
+                  "verse": 7,
+                  "content": "Прїи́де же де́нь ѡ҆прѣсно́кѡвъ, во́ньже подоба́ше жре́ти па́схꙋ:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f4a0aa",
+                  "chapter": 22,
+                  "verse": 8,
+                  "content": "и҆ посла̀ петра̀ и҆ і҆ѡа́нна, ре́къ: шє́дша ᲂу҆гото́вайта на́мъ па́схꙋ, да ꙗ҆́мы."
+                }
+              ]
+            }
+          },
+          {
+            "readingAssignment": {
+              "kind": "saint",
+              "date": "2026-12-25",
+              "title": "Преподобнаго отца нашего Спиридона чудотворца, епископа Тримифийскаго.",
+              "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/evangelie-bogosluzhebnoe-grazhdanskim-shriftom-s-udarenijami/",
+              "memoryId": "mineya-12-12-1"
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "gospel",
+              "bookSlug": "luki",
+              "number": 24,
+              "variant": null,
+              "label": "Лк 24",
+              "ranges": [
+                {
+                  "chapterFrom": 6,
+                  "chapterTo": 6,
+                  "verseFrom": 17,
+                  "verseTo": 23
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205e30ee48daf61f49cd7",
+              "textName": "От Луки",
+              "textAlias": "biblia-cs-luki-53",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205e30ee48daf61f49de5",
+                  "chapter": 6,
+                  "verse": 17,
+                  "content": "[Заⷱ҇ 24] И҆зше́дъ съ ни́ми, ста̀ на мѣ́стѣ ра́внѣ: и҆ наро́дъ ᲂу҆чн҃къ є҆гѡ̀, и҆ мно́жество мно́го люді́й ѿ всеѧ̀ і҆ꙋде́и и҆ і҆ерⷭ҇ли́ма, и҆ помо́рїѧ тѵ́рска и҆ сїдѡ́нска,"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49de6",
+                  "chapter": 6,
+                  "verse": 18,
+                  "content": "и҆̀же прїидо́ша послꙋ́шати є҆гѡ̀ и҆ и҆сцѣли́тисѧ ѿ недꙋ̑гъ свои́хъ, и҆ стра́ждꙋщїи ѿ дꙋ̑хъ нечи́стыхъ: и҆ и҆сцѣлѧ́хꙋсѧ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49de7",
+                  "chapter": 6,
+                  "verse": 19,
+                  "content": "И҆ ве́сь наро́дъ и҆ска́ше прикаса́тисѧ є҆мꙋ̀: ꙗ҆́кѡ си́ла ѿ негѡ̀ и҆схожда́ше и҆ и҆сцѣлѧ́ше всѧ̑."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49de8",
+                  "chapter": 6,
+                  "verse": 20,
+                  "content": "И҆ то́й возве́дъ ѻ҆́чи своѝ на ᲂу҆чн҃кѝ своѧ̑, гл҃аше: бл҃же́ни ни́щїи дꙋ́хомъ: ꙗ҆́кѡ ва́ше є҆́сть црⷭ҇твїе бж҃їе."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49de9",
+                  "chapter": 6,
+                  "verse": 21,
+                  "content": "Бл҃же́ни, а҆́лчꙋщїи нн҃ѣ: ꙗ҆́кѡ насы́титесѧ. Бл҃же́ни, пла́чꙋщїи нн҃ѣ: ꙗ҆́кѡ возсмѣе́тесѧ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49dea",
+                  "chapter": 6,
+                  "verse": 22,
+                  "content": "Бл҃же́ни бꙋ́дете, є҆гда̀ возненави́дѧтъ ва́съ человѣ́цы, и҆ є҆гда̀ разлꙋча́тъ вы̀ и҆ поно́сѧтъ, и҆ пронесꙋ́тъ и҆́мѧ ва́ше ꙗ҆́кѡ ѕло̀, сн҃а чл҃вѣ́ческагѡ ра́ди."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49deb",
+                  "chapter": 6,
+                  "verse": 23,
+                  "content": "Возра́дꙋйтесѧ въ то́й де́нь и҆ взыгра́йте: се́ бо, мзда̀ ва́ша мно́га на нб҃сѝ. По си̑мъ бо творѧ́хꙋ прⷪ҇ро́кѡмъ ѻ҆тцы̀ и҆́хъ."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.645Z"
+  }
+}

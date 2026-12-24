@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-27",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-14",
+  "movable": {
+    "week": 30,
+    "day": 7,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfca9",
+      "name": "Святых мученик: Фирса, Левкиа, Филимона Аполлониа, Ариана и Каллиника.",
+      "sign": "HALLELUJAH",
+      "signConditional": true
+    },
+    "secondary": []
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc340",
+    "alias": null,
+    "name": "Неделя 30-я по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 7,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "gospelMatins",
+        "title": "Евангелие на утрени",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "sunday",
+              "date": "2026-12-27",
+              "sundayGospel": 8
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "gospel",
+              "bookSlug": "ioanna",
+              "number": 64,
+              "variant": null,
+              "label": "Ин 64",
+              "ranges": [
+                {
+                  "chapterFrom": 20,
+                  "chapterTo": 20,
+                  "verseFrom": 11,
+                  "verseTo": 18
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205f90ee48daf61f4a157",
+              "textName": "От Иоанна",
+              "textAlias": "biblia-cs-ioanna-54",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205f90ee48daf61f4a499",
+                  "chapter": 20,
+                  "verse": 11,
+                  "content": "[Заⷱ҇ 64] Марі́а же стоѧ́ше ᲂу҆ гро́ба внѣ̀ пла́чꙋщи: ꙗ҆́коже пла́кашесѧ, прини́че во гро́бъ"
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a49a",
+                  "chapter": 20,
+                  "verse": 12,
+                  "content": "и҆ ви́дѣ два̀ а҆́гг҃ла въ бѣ́лыхъ (ри́захъ) сѣдѧ̑ща, є҆ди́наго ᲂу҆ главы̀ и҆ є҆ди́наго ᲂу҆ ногꙋ̀, и҆дѣ́же бѣ̀ лежа́ло тѣ́ло і҆и҃сово."
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a49b",
+                  "chapter": 20,
+                  "verse": 13,
+                  "content": "И҆ глаго́ласта є҆́й ѡ҆́на: же́но, что̀ пла́чешисѧ; Глаго́ла и҆́ма: ꙗ҆́кѡ взѧ́ша гдⷭ҇а моего̀, и҆ не вѣ́мъ, гдѣ̀ положи́ша є҆го̀."
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a49c",
+                  "chapter": 20,
+                  "verse": 14,
+                  "content": "И҆ сїѧ̑ ре́кши ѡ҆брати́сѧ вспѧ́ть и҆ ви́дѣ і҆и҃са стоѧ́ща, и҆ не вѣ́дѧше, ꙗ҆́кѡ і҆и҃съ є҆́сть."
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a49d",
+                  "chapter": 20,
+                  "verse": 15,
+                  "content": "Гл҃а є҆́й і҆и҃съ: же́но, что̀ пла́чеши; кого̀ и҆́щеши; Ѻ҆на́ (же) мнѧ́щи, ꙗ҆́кѡ вертогра́дарь є҆́сть, глаго́ла є҆мꙋ̀: го́споди, а҆́ще ты̀ є҆сѝ взѧ́лъ є҆го̀, повѣ́ждь мѝ, гдѣ̀ є҆сѝ положи́лъ є҆го̀, и҆ а҆́зъ возмꙋ̀ є҆го̀."
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a49e",
+                  "chapter": 20,
+                  "verse": 16,
+                  "content": "Гл҃а є҆́й і҆и҃съ: марі́е. Ѻ҆на́ (же) ѡ҆бра́щшисѧ глаго́ла є҆мꙋ̀: раввꙋні̀, є҆́же глаго́летсѧ, ᲂу҆чт҃лю."
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a49f",
+                  "chapter": 20,
+                  "verse": 17,
+                  "content": "Гл҃а є҆́й і҆и҃съ: не прикаса́йсѧ мнѣ̀, не ᲂу҆̀ бо взыдо́хъ ко ѻ҆ц҃ꙋ̀ моемꙋ̀: и҆ди́ же ко бра́тїи мое́й и҆ рцы̀ и҆̀мъ: восхождꙋ̀ ко ѻ҆ц҃ꙋ̀ моемꙋ̀ и҆ ѻ҆ц҃ꙋ̀ ва́шемꙋ, и҆ бг҃ꙋ моемꙋ̀ и҆ бг҃ꙋ ва́шемꙋ."
+                },
+                {
+                  "id": "6a8205f90ee48daf61f4a4a0",
+                  "chapter": 20,
+                  "verse": 18,
+                  "content": "Прїи́де (же) марі́а магдали́на повѣ́дающи ᲂу҆чн҃кѡ́мъ, ꙗ҆́кѡ ви́дѣ гдⷭ҇а, и҆ сїѧ̑ речѐ є҆́й."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "658832a211efc39875d3fb16",
+              "alias": "prolog-12-14-firs",
+              "name": "Ме́сяца того́же, в 14. Па́мять святы́х му́ченик Фи́рса и Левки́я",
+              "description": "Страдание святых мучеников Фирса и Левкия на 14 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 140,
+              "dneslovId": "8792",
+              "updatedAt": "2024-12-15T22:15:28.955Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676d70d025cfe2159193d3ee",
+              "alias": "prolog-14-12-filimon-apollonie",
+              "name": "В то́йже день па́мять святы́х му́ченик Филимо́на и Аполло́ния",
+              "description": "Житийное описание святых мученико Филимона, Аполлония и Ариана и Феотиха на 14 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 141,
+              "dneslovId": "8793",
+              "updatedAt": "2024-12-26T15:07:08.911Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6588353011efc39875d3fb18",
+              "alias": "prolog-14-12-trus",
+              "name": "В то́йже день, по человеколю́бии Бо́жию нанесе́ннаго нам стра́шнаго преще́ния тру́снаго, его́же ненаде́жно изба́ви нас Человеколю́бец Бог",
+              "description": "Память страшного прещения трусного на 14 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 147,
+              "dneslovId": null,
+              "updatedAt": "2024-12-26T16:25:39.984Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "feast",
+              "date": "2026-12-27",
+              "title": "Неделя святых Праотец",
+              "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/tipikon/48"
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "apostle",
+              "bookSlug": "kolossyanam",
+              "number": 257,
+              "variant": null,
+              "label": "Кол 257",
+              "ranges": [
+                {
+                  "chapterFrom": 3,
+                  "chapterTo": 3,
+                  "verseFrom": 4,
+                  "verseTo": 11
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8206770ee48daf61f4b070",
+              "textName": "К Колоссянам",
+              "textAlias": "biblia-cs-kolossyanam-69",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8206770ee48daf61f4b0a8",
+                  "chapter": 3,
+                  "verse": 4,
+                  "content": "[Заⷱ҇ 257] є҆гда́ (же) хрⷭ҇то́съ ꙗ҆ви́тсѧ, живо́тъ ва́шъ, тогда̀ и҆ вы̀ съ ни́мъ ꙗ҆вите́сѧ въ сла́вѣ."
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0a9",
+                  "chapter": 3,
+                  "verse": 5,
+                  "content": "Оу҆мертви́те ᲂу҆̀бо ᲂу҆́ды ва́шѧ, ꙗ҆̀же на землѝ: блꙋ́дъ, нечистотꙋ̀, стра́сть, по́хоть ѕлꙋ́ю и҆ лихоима́нїе, є҆́же є҆́сть і҆дѡлослꙋже́нїе,"
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0aa",
+                  "chapter": 3,
+                  "verse": 6,
+                  "content": "и҆́хже ра́ди грѧде́тъ гнѣ́въ бж҃їй на сы́ны противле́нїѧ,"
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0ab",
+                  "chapter": 3,
+                  "verse": 7,
+                  "content": "въ ни́хже и҆ вы̀ и҆ногда̀ ходи́сте, є҆гда̀ живѧ́сте въ ни́хъ."
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0ac",
+                  "chapter": 3,
+                  "verse": 8,
+                  "content": "Нн҃ѣ же ѿложи́те и҆ вы̀ та̑ всѧ̑: гнѣ́въ, ꙗ҆́рость, ѕло́бꙋ, хꙋле́нїе, срамосло́вїе ѿ ᲂу҆́стъ ва́шихъ:"
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0ad",
+                  "chapter": 3,
+                  "verse": 9,
+                  "content": "не лжи́те дрꙋ́гъ на дрꙋ́га, совле́кшесѧ ве́тхагѡ человѣ́ка съ дѣѧ́ньми є҆гѡ̀"
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0ae",
+                  "chapter": 3,
+                  "verse": 10,
+                  "content": "и҆ ѡ҆бле́кшесѧ въ но́ваго, ѡ҆бновлѧ́емаго въ ра́зꙋмъ по ѡ҆́бразꙋ созда́вшагѡ є҆го̀,"
+                },
+                {
+                  "id": "6a8206770ee48daf61f4b0af",
+                  "chapter": 3,
+                  "verse": 11,
+                  "content": "и҆дѣ́же нѣ́сть є҆́ллинъ, ни і҆ꙋде́й, ѡ҆брѣ́занїе и҆ неѡбрѣ́занїе, ва́рваръ и҆ скѵ́ѳъ, ра́бъ и҆ свобо́дь, но всѧ́чєскаѧ и҆ во всѣ́хъ хрⷭ҇то́съ."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "feast",
+              "date": "2026-12-27",
+              "title": "Неделя святых праотец.",
+              "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/tipikon/48"
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "gospel",
+              "bookSlug": "luki",
+              "number": 76,
+              "variant": null,
+              "label": "Лк 76",
+              "ranges": [
+                {
+                  "chapterFrom": 14,
+                  "chapterTo": 14,
+                  "verseFrom": 16,
+                  "verseTo": 24
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205e30ee48daf61f49cd7",
+              "textName": "От Луки",
+              "textAlias": "biblia-cs-luki-53",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205e30ee48daf61f49f7b",
+                  "chapter": 14,
+                  "verse": 16,
+                  "content": "[Заⷱ҇ 76] Ѻ҆́нъ же речѐ є҆мꙋ̀: человѣ́къ нѣ́кїй сотворѝ ве́черю ве́лїю и҆ зва̀ мнѡ́ги:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f7c",
+                  "chapter": 14,
+                  "verse": 17,
+                  "content": "и҆ посла̀ раба̀ своего̀ въ го́дъ ве́чери рещѝ зва̑ннымъ: грѧди́те, ꙗ҆́кѡ ᲂу҆жѐ готѡ́ва сꙋ́ть всѧ̑."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f7d",
+                  "chapter": 14,
+                  "verse": 18,
+                  "content": "И҆ нача́ша вкꙋ́пѣ ѿрица́тисѧ всѝ. Пе́рвый речѐ є҆мꙋ̀: село̀ кꙋпи́хъ и҆ и҆́мамъ нꙋ́ждꙋ и҆зы́ти и҆ ви́дѣти є҆̀: молю́тисѧ, и҆мѣ́й мѧ̀ ѿрече́на."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f7e",
+                  "chapter": 14,
+                  "verse": 19,
+                  "content": "И҆ дрꙋгі́й речѐ: сꙋпрꙋ̑гъ волѡ́въ кꙋпи́хъ пѧ́ть и҆ грѧдꙋ̀ и҆скꙋси́ти и҆̀хъ: молю́ тѧ, и҆мѣ́й мѧ̀ ѿрече́на."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f7f",
+                  "chapter": 14,
+                  "verse": 20,
+                  "content": "И҆ дрꙋгі́й речѐ: женꙋ̀ поѧ́хъ и҆ сегѡ̀ ра́ди не могꙋ̀ прїитѝ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f80",
+                  "chapter": 14,
+                  "verse": 21,
+                  "content": "И҆ прише́дъ ра́бъ то́й повѣ́да господи́нꙋ своемꙋ̀ сїѧ̑. Тогда̀ разгнѣ́вавсѧ до́мꙋ влады́ка, речѐ рабꙋ̀ своемꙋ̀: и҆зы́ди ско́рѡ на распꙋ̑тїѧ и҆ стѡ́гны гра́да, и҆ ни́щыѧ и҆ бѣ̑дныѧ и҆ слѣпы̑ѧ и҆ хрѡмы́ѧ введѝ сѣ́мѡ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f81",
+                  "chapter": 14,
+                  "verse": 22,
+                  "content": "И҆ речѐ ра́бъ: го́споди, бы́сть ꙗ҆́коже повелѣ́лъ є҆сѝ, и҆ є҆щѐ мѣ́сто є҆́сть."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f82",
+                  "chapter": 14,
+                  "verse": 23,
+                  "content": "И҆ речѐ господи́нъ къ рабꙋ̀: и҆зы́ди на пꙋти̑ и҆ халꙋ̑ги, и҆ ᲂу҆бѣдѝ вни́ти, да напо́лнитсѧ до́мъ мо́й:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f83",
+                  "chapter": 14,
+                  "verse": 24,
+                  "content": "глаго́лю бо ва́мъ, ꙗ҆́кѡ ни є҆ди́нъ мꙋже́й тѣ́хъ зва́нныхъ вкꙋ́ситъ моеѧ̀ ве́чери: мно́зи бо сꙋ́ть зва́ни, ма́лѡ же и҆збра́нныхъ."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.646Z"
+  }
+}

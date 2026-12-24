@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-29",
+  "churchDate": {
+    "month": 12,
+    "day": 16
+  },
+  "weekday": "vtornik",
+  "weekdayLabel": "вторник",
+  "dayVariant": "sedmichny",
+  "pascha": "2026-04-12",
+  "paschaOffset": 261,
+  "tone": 5,
+  "triod": null,
+  "triodLabel": null,
+  "postWeek": null,
+  "memories": [
+    {
+      "memoryId": "mineya-12-16-1",
+      "label": "Свята́го проро́ка Агге́я",
+      "book": "menaion"
+    }
+  ],
+  "variants": [
+    {
+      "key": "ustavny",
+      "label": "Служба без знака, седмичный день",
+      "sign": "bez-znaka",
+      "dayVariant": "sedmichny",
+      "feast": null,
+      "why": "Типикон, месяцеслов 16 декабря. Церковное Око, 638:22 и общий субботний чин.",
+      "mark": "ustav-default",
+      "markLabel": "полагается",
+      "citationVerified": true,
+      "fastingLabel": "Рождественский пост: елей и вино",
+      "fasting": [
+        {
+          "ruleId": 83,
+          "chapter": 33,
+          "label": "Рождественский пост, вторник и четверг — елей и вино, без рыбы",
+          "who": null,
+          "allow": "elei",
+          "allowLabel": "елей и вино",
+          "meals": null,
+          "dishes": null,
+          "until": null,
+          "period": "rozhdestvenskiy-post",
+          "periodLabel": "Рождественский пост",
+          "postWeek": null,
+          "weekday": "vtornik",
+          "triod": null,
+          "feastMonth": null,
+          "feastDay": null,
+          "sign": null,
+          "prestol": false,
+          "citation": "Типикон, гл. 33: «яко в пост святых апостол, и Христова Рождества, во вторник, и четверток, рыбы не ядим, но елей и вино точию».",
+          "citationVerified": true,
+          "note": null,
+          "ourReading": false,
+          "inherited": false,
+          "score": 2,
+          "markLabel": "полагается",
+          "disputed": false
+        }
+      ],
+      "hram": null,
+      "services": [
+        {
+          "key": "vespers",
+          "label": "Вечерня",
+          "ordoId": "jerusalem-rus-synodal-vespers-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "compline",
+          "label": "Повечерие",
+          "ordoId": "jerusalem-rus-synodal-compline-small",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "midnight",
+          "label": "Полунощница",
+          "ordoId": "jerusalem-rus-synodal-midnight-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "matins",
+          "label": "Утреня",
+          "ordoId": "jerusalem-rus-synodal-matins-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-1",
+          "label": "Час 1-й",
+          "ordoId": "jerusalem-rus-synodal-hour-1-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-3",
+          "label": "Час 3-й",
+          "ordoId": "jerusalem-rus-synodal-hour-3-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-6",
+          "label": "Час 6-й",
+          "ordoId": "jerusalem-rus-synodal-hour-6-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-9",
+          "label": "Час 9-й",
+          "ordoId": "jerusalem-rus-synodal-hour-9-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "izobrazitelny",
+          "label": "Изобразительны",
+          "ordoId": "jerusalem-rus-synodal-izobrazitelny",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "liturgy",
+          "label": "Литургия",
+          "ordoId": "jerusalem-rus-synodal-liturgy-chrysostom",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        }
+      ],
+      "stoyaniya": [
+        {
+          "key": "2026-12-28:vecher",
+          "civil": "2026-12-28",
+          "part": "vecher",
+          "partLabel": "вечером",
+          "services": [
+            {
+              "key": "vespers",
+              "label": "Вечерня",
+              "ordoId": "jerusalem-rus-synodal-vespers-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "compline",
+              "label": "Повечерие",
+              "ordoId": "jerusalem-rus-synodal-compline-small",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            }
+          ],
+          "why": [
+            "день начинается вечером: вечерня и всенощное этого дня служатся накануне вечером"
+          ]
+        },
+        {
+          "key": "2026-12-29:utro",
+          "civil": "2026-12-29",
+          "part": "utro",
+          "partLabel": "утром",
+          "services": [
+            {
+              "key": "midnight",
+              "label": "Полунощница",
+              "ordoId": "jerusalem-rus-synodal-midnight-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "matins",
+              "label": "Утреня",
+              "ordoId": "jerusalem-rus-synodal-matins-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-1",
+              "label": "Час 1-й",
+              "ordoId": "jerusalem-rus-synodal-hour-1-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-3",
+              "label": "Час 3-й",
+              "ordoId": "jerusalem-rus-synodal-hour-3-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-6",
+              "label": "Час 6-й",
+              "ordoId": "jerusalem-rus-synodal-hour-6-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-9",
+              "label": "Час 9-й",
+              "ordoId": "jerusalem-rus-synodal-hour-9-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "izobrazitelny",
+              "label": "Изобразительны",
+              "ordoId": "jerusalem-rus-synodal-izobrazitelny",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "liturgy",
+              "label": "Литургия",
+              "ordoId": "jerusalem-rus-synodal-liturgy-chrysostom",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            }
+          ],
+          "why": []
+        }
+      ]
+    },
+    {
+      "key": "synodal-haggai-alleluia",
+      "label": "Аггею с «Аллилуиа»",
+      "sign": "alliluinaya",
+      "dayVariant": "sedmichny",
+      "feast": null,
+      "why": "Типикон, месяцеслов 16 декабря, «Аллилуиа, или тропарь».",
+      "mark": "ustav-allowed",
+      "markLabel": "допускаемо уставом",
+      "citationVerified": true,
+      "fastingLabel": "Рождественский пост: елей и вино",
+      "fasting": [
+        {
+          "ruleId": 83,
+          "chapter": 33,
+          "label": "Рождественский пост, вторник и четверг — елей и вино, без рыбы",
+          "who": null,
+          "allow": "elei",
+          "allowLabel": "елей и вино",
+          "meals": null,
+          "dishes": null,
+          "until": null,
+          "period": "rozhdestvenskiy-post",
+          "periodLabel": "Рождественский пост",
+          "postWeek": null,
+          "weekday": "vtornik",
+          "triod": null,
+          "feastMonth": null,
+          "feastDay": null,
+          "sign": null,
+          "prestol": false,
+          "citation": "Типикон, гл. 33: «яко в пост святых апостол, и Христова Рождества, во вторник, и четверток, рыбы не ядим, но елей и вино точию».",
+          "citationVerified": true,
+          "note": null,
+          "ourReading": false,
+          "inherited": false,
+          "score": 2,
+          "markLabel": "полагается",
+          "disputed": false
+        }
+      ],
+      "hram": null,
+      "services": [
+        {
+          "key": "vespers",
+          "label": "Вечерня",
+          "ordoId": "jerusalem-rus-synodal-vespers-alliluia",
+          "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "compline",
+          "label": "Повечерие",
+          "ordoId": "jerusalem-rus-synodal-compline-small",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "midnight",
+          "label": "Полунощница",
+          "ordoId": "jerusalem-rus-synodal-midnight-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "matins",
+          "label": "Утреня",
+          "ordoId": "jerusalem-rus-synodal-matins-alliluia",
+          "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-1",
+          "label": "Час 1-й",
+          "ordoId": "jerusalem-rus-synodal-hour-1-alliluia",
+          "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-3",
+          "label": "Час 3-й",
+          "ordoId": "jerusalem-rus-synodal-hour-3-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-6",
+          "label": "Час 6-й",
+          "ordoId": "jerusalem-rus-synodal-hour-6-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "hour-9",
+          "label": "Час 9-й",
+          "ordoId": "jerusalem-rus-synodal-hour-9-daily",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "izobrazitelny",
+          "label": "Изобразительны",
+          "ordoId": "jerusalem-rus-synodal-izobrazitelny",
+          "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        },
+        {
+          "key": "liturgy",
+          "label": "Литургия",
+          "ordoId": "jerusalem-rus-synodal-izobrazitelny",
+          "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+          "mark": "ustav-default",
+          "markLabel": "полагается",
+          "replacedBy": null,
+          "placementWhy": null
+        }
+      ],
+      "stoyaniya": [
+        {
+          "key": "2026-12-28:vecher",
+          "civil": "2026-12-28",
+          "part": "vecher",
+          "partLabel": "вечером",
+          "services": [
+            {
+              "key": "vespers",
+              "label": "Вечерня",
+              "ordoId": "jerusalem-rus-synodal-vespers-alliluia",
+              "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "compline",
+              "label": "Повечерие",
+              "ordoId": "jerusalem-rus-synodal-compline-small",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            }
+          ],
+          "why": [
+            "день начинается вечером: вечерня и всенощное этого дня служатся накануне вечером"
+          ]
+        },
+        {
+          "key": "2026-12-29:utro",
+          "civil": "2026-12-29",
+          "part": "utro",
+          "partLabel": "утром",
+          "services": [
+            {
+              "key": "midnight",
+              "label": "Полунощница",
+              "ordoId": "jerusalem-rus-synodal-midnight-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "matins",
+              "label": "Утреня",
+              "ordoId": "jerusalem-rus-synodal-matins-alliluia",
+              "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-1",
+              "label": "Час 1-й",
+              "ordoId": "jerusalem-rus-synodal-hour-1-alliluia",
+              "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-3",
+              "label": "Час 3-й",
+              "ordoId": "jerusalem-rus-synodal-hour-3-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-6",
+              "label": "Час 6-й",
+              "ordoId": "jerusalem-rus-synodal-hour-6-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "hour-9",
+              "label": "Час 9-й",
+              "ordoId": "jerusalem-rus-synodal-hour-9-daily",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "izobrazitelny",
+              "label": "Изобразительны",
+              "ordoId": "jerusalem-rus-synodal-izobrazitelny",
+              "namedBy": "jerusalem/rus-synodal/day-variant/sedmichny",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            },
+            {
+              "key": "liturgy",
+              "label": "Литургия",
+              "ordoId": "jerusalem-rus-synodal-izobrazitelny",
+              "namedBy": "jerusalem/rus-synodal/sign/alliluinaya",
+              "mark": "ustav-default",
+              "markLabel": "полагается",
+              "replacedBy": null,
+              "placementWhy": null
+            }
+          ],
+          "why": []
+        }
+      ]
+    }
+  ],
+  "transfers": [],
+  "kafizmy": {
+    "matins": [
+      7,
+      8,
+      9
+    ],
+    "vespers": [
+      18
+    ],
+    "hours": [],
+    "midnight": []
+  }
+}

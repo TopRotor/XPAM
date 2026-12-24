@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-28",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-15",
+  "movable": {
+    "week": 31,
+    "day": 1,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfcaa",
+      "name": "Святаго священномученика Елевфериа",
+      "sign": "NO_SIGN",
+      "signConditional": false
+    },
+    "secondary": [
+      {
+        "id": "6a83279a13bc0a5b12dcfcab",
+        "name": "И преподобнаго отца нашего Павла, иже в Латре.",
+        "sign": "NO_SIGN",
+        "signConditional": false
+      }
+    ]
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc342",
+    "alias": null,
+    "name": "Понедельник тридцать первой седмицы по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 1,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "kathisma1",
+        "title": "По первой кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Отрывок 106",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "e33b458a2f56412cfe4c6cac",
+              "alias": "tolkovoe-evangelie-ot-luki-106",
+              "name": "Отрывок 106 — зачало 84",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6a830695bf9411b8a617d148",
+              "bookIndex": 106,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.306Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "kathisma2",
+        "title": "По второй кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Статьи 12.1",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "b4a034ccbb72c2a1a90d4059",
+              "alias": "margarit-statija-12-1",
+              "name": "Тогожде на иудея слово шестое · статья 1",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6992d190b9df99cbe01f6174",
+              "bookIndex": null,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.648Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song3",
+        "title": "По третьей песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6afe1eb1c5e3fd3fe4b0629c",
+              "alias": "tolkovyy-apostol-pavlovy-079",
+              "name": "Послание к Ефесянам — чтение 79",
+              "description": "Рядовое чтение Толкового Апостола · Еф. 3:8–4:6 · Завершающее зачало 224А",
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "63e0a18f61c39059532d1f2e",
+              "bookIndex": 1200,
+              "dneslovId": null,
+              "updatedAt": "2026-11-18T21:54:53.086Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6588457311efc39875d3fb19",
+              "alias": "prolog-12-15-elevferij",
+              "name": "Ме́сяца того́же, в 15. Память свята́го священному́ченика Елевфе́рия",
+              "description": "Житие и страдание святого священномученика Елевферия на 15 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 150,
+              "dneslovId": "8794",
+              "updatedAt": "2024-12-15T22:16:02.368Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676e8416fff0d0b0153f0a1b",
+              "alias": "prolog-15-12-elevferie",
+              "name": "В то́йже день свята́го му́ченика Елевфе́рия кувикула́рия",
+              "description": "Житийное описание святого мученика Елевферия кувикулария на 15 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 151,
+              "dneslovId": "2545",
+              "updatedAt": "2025-01-15T15:30:46.421Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676e8725fff0d0b0153f0a1f",
+              "alias": "prolog-15-12-pard",
+              "name": "В то́йже день, преподо́бнаго отца́ на́шего Па́рда отше́льника",
+              "description": "Житийное описание святого преподобного Парда отшельника на 15 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 152,
+              "dneslovId": "4936",
+              "updatedAt": "2024-12-27T10:54:18.612Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6588487111efc39875d3fb1b",
+              "alias": "prolog-12-15-slovo-moisea",
+              "name": "В то́йже день поуче́ние от слове́с отца́ Моисе́я, и́же посла́ ко а́вве Пи́мину",
+              "description": "Поучение от слов отца Моисея, которые тот послал к отцу Пимену",
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 151,
+              "dneslovId": null,
+              "updatedAt": "2023-12-24T15:05:32.424Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-28",
+              "lectionaryWeek": 31
+            },
+            "cite": null,
+            "description": "Евр. 329А",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f77b",
+              "source": "apostle",
+              "bookSlug": "evreyam",
+              "number": 329,
+              "variant": "А",
+              "label": "Евр. 329А",
+              "ranges": [
+                {
+                  "chapterFrom": 11,
+                  "verseFrom": 17,
+                  "chapterTo": 11,
+                  "verseTo": 23
+                },
+                {
+                  "chapterFrom": 11,
+                  "verseFrom": 27,
+                  "chapterTo": 11,
+                  "verseTo": 31
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82069f0ee48daf61f4b269",
+              "textName": "К Евреям",
+              "textAlias": "biblia-cs-evreyam-76",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82069f0ee48daf61f4b34b",
+                  "chapter": 11,
+                  "verse": 17,
+                  "content": "[Заⷱ҇ 329] Вѣ́рою приведѐ а҆враа́мъ і҆саа́ка и҆скꙋша́емь, и҆ є҆диноро́днаго приноша́ше, ѡ҆бѣтова̑нїѧ прїе́мый,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b34c",
+                  "chapter": 11,
+                  "verse": 18,
+                  "content": "къ немꙋ́же гл҃ано бы́сть: ꙗ҆́кѡ ѡ҆ і҆саа́цѣ нарече́тсѧ тебѣ̀ сѣ́мѧ:"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b34d",
+                  "chapter": 11,
+                  "verse": 19,
+                  "content": "помы́сливъ, ꙗ҆́кѡ и҆ и҆з̾ ме́ртвыхъ воскр҃си́ти си́ленъ (є҆́сть) бг҃ъ, тѣ́мже того̀ и҆ въ при́тчѣ прїѧ́тъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b34e",
+                  "chapter": 11,
+                  "verse": 20,
+                  "content": "Вѣ́рою ѡ҆ грѧдꙋ́щихъ благословѝ і҆саа́къ і҆а́кѡва и҆ и҆са́ѵа."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b34f",
+                  "chapter": 11,
+                  "verse": 21,
+                  "content": "Вѣ́рою і҆а́кѡвъ ᲂу҆мира́ѧ коего́ждо сы́на і҆ѡ́сифова благословѝ и҆ поклони́сѧ на ве́рхъ жезла̀ є҆гѡ̀."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b350",
+                  "chapter": 11,
+                  "verse": 22,
+                  "content": "Вѣ́рою і҆ѡ́сифъ ᲂу҆мира́ѧ ѡ҆ и҆схожде́нїи сынѡ́въ і҆и҃левыхъ па́мѧтствова и҆ ѡ҆ косте́хъ свои́хъ заповѣ́да."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b351",
+                  "chapter": 11,
+                  "verse": 23,
+                  "content": "Вѣ́рою мѡѷсе́й роди́всѧ сокрове́нъ бы́сть трѝ мцⷭ҇ы ѿ ѻ҆тє́цъ свои́хъ, занѐ ви́дѣша красно̀ ѻ҆троча̀ и҆ не ᲂу҆боѧ́шасѧ повелѣ́нїѧ царе́ва."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b355",
+                  "chapter": 11,
+                  "verse": 27,
+                  "content": "Вѣ́рою ѡ҆ста́ви є҆гѵ́петъ, не ᲂу҆боѧ́всѧ ꙗ҆́рости царе́вы: неви́димаго бо ꙗ҆́кѡ ви́дѧ, терпѧ́ше."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b356",
+                  "chapter": 11,
+                  "verse": 28,
+                  "content": "Вѣ́рою сотворѝ па́схꙋ и҆ проли́тїе кро́ве, да не погꙋблѧ́ѧй перворождє́ннаѧ ко́снетсѧ и҆́хъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b357",
+                  "chapter": 11,
+                  "verse": 29,
+                  "content": "Вѣ́рою преидо́ша чермно́е мо́ре а҆́ки по сꙋ́сѣ землѝ: є҆гѡ́же и҆скꙋше́нїе прїе́мше є҆гѵ́птѧне и҆стопи́шасѧ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b358",
+                  "chapter": 11,
+                  "verse": 30,
+                  "content": "Вѣ́рою стѣ́ны і҆ерїхѡ̑нскїѧ падо́ша ѡ҆бхожде́нїемъ седми́хъ дні́й."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b359",
+                  "chapter": 11,
+                  "verse": 31,
+                  "content": "Вѣ́рою раа́въ блꙋдни́ца не поги́бе съ сопроти́вльшимисѧ, прїи́мши схо́дники {соглѧда́тєли} съ ми́ромъ (и҆ и҆ны́мъ пꙋте́мъ и҆зве́дши)."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-28",
+              "lectionaryWeek": 30
+            },
+            "cite": null,
+            "description": "Мк. 33",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f519",
+              "source": "gospel",
+              "bookSlug": "marka",
+              "number": 33,
+              "variant": null,
+              "label": "Мк. 33",
+              "ranges": [
+                {
+                  "chapterFrom": 8,
+                  "verseFrom": 11,
+                  "chapterTo": 8,
+                  "verseTo": 21
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205cd0ee48daf61f49a30",
+              "textName": "От Марка",
+              "textAlias": "biblia-cs-marka-52",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205cd0ee48daf61f49b58",
+                  "chapter": 8,
+                  "verse": 11,
+                  "content": "[Заⷱ҇ 33] И҆ и҆зыдо́ша фарїсе́є и҆ нача́ша стѧза́тисѧ съ ни́мъ, и҆́щꙋще ѿ негѡ̀ зна́менїѧ съ нб҃сѐ, и҆скꙋша́юще є҆го̀."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b59",
+                  "chapter": 8,
+                  "verse": 12,
+                  "content": "И҆ воздохнꙋ́въ дх҃омъ свои́мъ, гл҃а: что̀ ро́дъ се́й зна́менїѧ и҆́щетъ; а҆ми́нь гл҃ю ва́мъ, а҆́ще да́стсѧ ро́дꙋ семꙋ̀ зна́менїе."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b5a",
+                  "chapter": 8,
+                  "verse": 13,
+                  "content": "И҆ ѡ҆ста́вль и҆̀хъ, влѣ́зъ па́ки въ кора́бль, (и҆) и҆́де на ѡ҆́нъ по́лъ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b5b",
+                  "chapter": 8,
+                  "verse": 14,
+                  "content": "И҆ забы́ша ᲂу҆чн҃цы̀ є҆гѡ̀ взѧ́ти хлѣ́бы и҆ ра́звѣ є҆ди́нагѡ хлѣ́ба не и҆мѧ́хꙋ съ собо́ю въ кораблѝ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b5c",
+                  "chapter": 8,
+                  "verse": 15,
+                  "content": "И҆ преща́ше и҆̀мъ, гл҃ѧ: зри́те, блюди́тесѧ ѿ ква́са фарїсе́йска и҆ ѿ ква́са и҆́рѡдова."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b5d",
+                  "chapter": 8,
+                  "verse": 16,
+                  "content": "И҆ помышлѧ́хꙋ, дрꙋ́гъ ко дрꙋ́гꙋ глаго́люще, ꙗ҆́кѡ хлѣ́бы не и҆́мамы."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b5e",
+                  "chapter": 8,
+                  "verse": 17,
+                  "content": "И҆ разꙋмѣ́въ і҆и҃съ, гл҃а и҆̀мъ: что̀ помышлѧ́ете, ꙗ҆́кѡ хлѣ́бы не и҆́мате; не ᲂу҆̀ ли чꙋ́вствꙋете, нижѐ разꙋмѣ́ете; є҆ще́ ли ѡ҆камене́но се́рдце ва́ше и҆́мате;"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b5f",
+                  "chapter": 8,
+                  "verse": 18,
+                  "content": "ѻ҆́чи и҆мꙋ́ще не ви́дите; и҆ ᲂу҆́шы и҆мꙋ́ще не слы́шите; и҆ не по́мните ли,"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b60",
+                  "chapter": 8,
+                  "verse": 19,
+                  "content": "є҆гда̀ пѧ́ть хлѣ́бы преломи́хъ въ пѧ́ть ты́сѧщъ, коли́кѡ кѡ́шъ и҆спо́лнь ᲂу҆крꙋ̑хъ прїѧ́сте; Глаго́лаша є҆мꙋ̀: двана́десѧть."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b61",
+                  "chapter": 8,
+                  "verse": 20,
+                  "content": "Є҆гда́ же се́дмь въ четы́ре ты́сѧщы, коли́кѡ ко́шницъ и҆сполнє́нїѧ ᲂу҆крꙋ̑хъ взѧ́сте; Ѻ҆ни́ же рѣ́ша: се́дмь."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b62",
+                  "chapter": 8,
+                  "verse": 21,
+                  "content": "И҆ гл҃а и҆̀мъ: ка́кѡ не разꙋмѣ́ете;"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.650Z"
+  }
+}

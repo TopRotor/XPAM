@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-29",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-16",
+  "movable": {
+    "week": 31,
+    "day": 2,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfcac",
+      "name": "Святаго пророка Аггеа.",
+      "sign": "HALLELUJAH",
+      "signConditional": true
+    },
+    "secondary": []
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc343",
+    "alias": null,
+    "name": "Вторник тридцать первой седмицы по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 2,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "kathisma1",
+        "title": "По первой кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Отрывки 107–108",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "a9cf984b9b88c1b661fa4e29",
+              "alias": "tolkovoe-evangelie-ot-luki-chtenie-107-108",
+              "name": "Толковое Евангелие от Луки · отрывки 107–108",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6a830695bf9411b8a617d148",
+              "bookIndex": null,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.601Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song3",
+        "title": "По третьей песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6afe1eb1c5e3fd3fe4b0629d",
+              "alias": "tolkovyy-apostol-pavlovy-080",
+              "name": "Послание к Ефесянам — чтение 80",
+              "description": "Рядовое чтение Толкового Апостола · Еф. 4:7–4:19 · Завершающее зачало 225",
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "63e0a18f61c39059532d1f2e",
+              "bookIndex": 1201,
+              "dneslovId": null,
+              "updatedAt": "2026-11-18T21:54:53.086Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "65884b3811efc39875d3fb1c",
+              "alias": "prolog-12-16-aggei",
+              "name": "Ме́сяца того́же, в 16. Па́мять свята́го проро́ка Агге́я",
+              "description": "Житийное описание пророка Аггея на 16 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 160,
+              "dneslovId": "2919",
+              "updatedAt": "2024-12-15T22:16:37.922Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676fc70a41b18d75028a5c48",
+              "alias": "prolog-16-12-marin",
+              "name": "В то́йже день па́мять свята́го му́ченика Мари́на",
+              "description": "Житийное описание святого мученика Марина Римского на 16 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 161,
+              "dneslovId": "5117",
+              "updatedAt": "2025-01-15T15:31:10.368Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "676fecdb41b18d75028a5c4b",
+              "alias": "prolog-16-12-theofania",
+              "name": "В то́йже день па́мять присновоспомина́емыя цари́цы и чудотво́рицы Феофа́нии, супру́жницы бы́вшия Льва прему́драго царя́",
+              "description": "Житийное описание святой блаженной царицы Феофании Византийской на 16 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 162,
+              "dneslovId": "21",
+              "updatedAt": "2025-01-15T15:33:35.817Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "65884f4311efc39875d3fb1e",
+              "alias": "prolog-12-16-ne-osuzdati",
+              "name": "В то́йже день сло́во, я́ко не подоба́ет осужда́ти согреши́вшаго",
+              "description": "Слово о том, что не подобает осуждать согрешающего",
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 169,
+              "dneslovId": null,
+              "updatedAt": "2024-12-29T11:33:48.809Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-29",
+              "lectionaryWeek": 31
+            },
+            "cite": null,
+            "description": "Евр. 333А",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f781",
+              "source": "apostle",
+              "bookSlug": "evreyam",
+              "number": 333,
+              "variant": "А",
+              "label": "Евр. 333А",
+              "ranges": [
+                {
+                  "chapterFrom": 12,
+                  "verseFrom": 25,
+                  "chapterTo": 12,
+                  "verseTo": 26
+                },
+                {
+                  "chapterFrom": 13,
+                  "verseFrom": 22,
+                  "chapterTo": 13,
+                  "verseTo": 25
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82069f0ee48daf61f4b269",
+              "textName": "К Евреям",
+              "textAlias": "biblia-cs-evreyam-76",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82069f0ee48daf61f4b37b",
+                  "chapter": 12,
+                  "verse": 25,
+                  "content": "[Заⷱ҇ 333] Блюди́те (же), да не ѿрече́тесѧ гл҃ющагѡ. А҆́ще бо не и҆збѣжа́ша ѻ҆нѝ ѿре́кшїисѧ прⷪ҇ро́чествꙋющагѡ на землѝ, мно́жае па́че мы̀ ѿрица́ющїисѧ нбⷭ҇нагѡ,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b37c",
+                  "chapter": 12,
+                  "verse": 26,
+                  "content": "є҆гѡ́же гла́съ зе́млю тогда̀ поколеба̀, нн҃ѣ же ѡ҆бѣтова̀, гл҃ѧ: є҆щѐ є҆ди́ною а҆́зъ потрѧсꙋ̀ не то́кмѡ земле́ю, но и҆ нб҃омъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b395",
+                  "chapter": 13,
+                  "verse": 22,
+                  "content": "Молю́ же вы̀, бра́тїе, прїими́те сло́во ᲂу҆тѣше́нїѧ: и҆́бо вма́лѣ написа́въ посла́хъ ва́мъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b396",
+                  "chapter": 13,
+                  "verse": 23,
+                  "content": "Зна́йте бра́та на́шего ѿпꙋще́на тїмоѳе́а, съ ни́мже, а҆́ще скорѣ́е прїи́детъ, ᲂу҆зрю̀ ва́съ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b397",
+                  "chapter": 13,
+                  "verse": 24,
+                  "content": "Цѣлꙋ́йте всѧ̑ наста́вники ва́шѧ и҆ всѧ̑ ст҃ы̑ѧ. Цѣлꙋ́ютъ вы̀ и҆̀же ѿ і҆талі́и сꙋ́щїи."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b398",
+                  "chapter": 13,
+                  "verse": 25,
+                  "content": "Блгⷣть со всѣ́ми ва́ми. А҆ми́нь."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-29",
+              "lectionaryWeek": 30
+            },
+            "cite": null,
+            "description": "Мк. 34",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f51a",
+              "source": "gospel",
+              "bookSlug": "marka",
+              "number": 34,
+              "variant": null,
+              "label": "Мк. 34",
+              "ranges": [
+                {
+                  "chapterFrom": 8,
+                  "verseFrom": 22,
+                  "chapterTo": 8,
+                  "verseTo": 26
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205cd0ee48daf61f49a30",
+              "textName": "От Марка",
+              "textAlias": "biblia-cs-marka-52",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205cd0ee48daf61f49b63",
+                  "chapter": 8,
+                  "verse": 22,
+                  "content": "[Заⷱ҇ 34] И҆ прїи́де въ виѳсаі́дꙋ: и҆ приведо́ша къ немꙋ̀ слѣ́па, и҆ молѧ́хꙋ є҆го̀, да є҆гѡ̀ ко́снетсѧ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b64",
+                  "chapter": 8,
+                  "verse": 23,
+                  "content": "И҆ є҆́мь за рꙋ́кꙋ слѣпа́го, и҆зведѐ є҆го̀ во́нъ и҆з̾ ве́си: и҆ плю́нꙋвъ на ѻ҆́чи є҆гѡ̀, (и҆) возло́жь рꙋ́цѣ на́нь, вопроша́ше є҆го̀, а҆́ще что̀ ви́дитъ;"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b65",
+                  "chapter": 8,
+                  "verse": 24,
+                  "content": "И҆ воззрѣ́въ глаго́лаше: ви́жꙋ человѣ́ки ꙗ҆́кѡ дре́вїе ходѧ́щѧ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b66",
+                  "chapter": 8,
+                  "verse": 25,
+                  "content": "Пото́мъ (же) па́ки возложѝ рꙋ́цѣ на ѻ҆́чи є҆гѡ̀ и҆ сотворѝ є҆го̀ прозрѣ́ти: и҆ ᲂу҆твори́сѧ {и҆ и҆сцѣлѣ̀} и҆ ᲂу҆зрѣ̀ свѣ́тлѡ всѐ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b67",
+                  "chapter": 8,
+                  "verse": 26,
+                  "content": "И҆ посла̀ є҆го̀ въ до́мъ є҆гѡ̀, гл҃ѧ: ни въ ве́сь вни́ди, ни повѣ́ждь комꙋ̀ въ ве́си."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.650Z"
+  }
+}

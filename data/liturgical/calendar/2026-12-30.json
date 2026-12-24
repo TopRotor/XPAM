@@ -1,0 +1,622 @@
+{
+  "date": "2026-12-30",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-17",
+  "movable": {
+    "week": 31,
+    "day": 3,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfcad",
+      "name": "Святаго пророка Даниила: и святых триех отроков: Анании, Азарии и Мисаила.",
+      "sign": "SIX_STICHERA",
+      "signConditional": false
+    },
+    "secondary": []
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc344",
+    "alias": null,
+    "name": "Среда тридцать первой седмицы по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 3,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "kathisma1",
+        "title": "По первой кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Отрывок 109",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "688df3c5dbff47ca8fceddb6",
+              "alias": "tolkovoe-evangelie-ot-luki-109",
+              "name": "Отрывок 109 — «Въпрошенъ же бывъ отъ фарисей»",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6a830695bf9411b8a617d148",
+              "bookIndex": 109,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.307Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "kathisma2",
+        "title": "По второй кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Статьи 12.2",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "85cfea9376dba79a3cfac282",
+              "alias": "margarit-statija-12-2",
+              "name": "Тогожде на иудея слово шестое · статья 2",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6992d190b9df99cbe01f6174",
+              "bookIndex": null,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.649Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song3",
+        "title": "По третьей песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6afe1eb1c5e3fd3fe4b0629e",
+              "alias": "tolkovyy-apostol-pavlovy-081",
+              "name": "Послание к Ефесянам — чтение 81",
+              "description": "Рядовое чтение Толкового Апостола · Еф. 4:20–4:32 · Завершающее зачало 227",
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "63e0a18f61c39059532d1f2e",
+              "bookIndex": 1202,
+              "dneslovId": null,
+              "updatedAt": "2026-11-18T21:54:53.086Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "65885c8211efc39875d3fb1f",
+              "alias": "prolog-12-17-danil",
+              "name": "Ме́сяца того́же, в 17. Память святы́х трие́х о́трок и Дани́ла проро́ка",
+              "description": "Житийное описание пророка Даниила и трех отроков на 17 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 170,
+              "dneslovId": "8795",
+              "updatedAt": "2024-12-15T22:17:43.105Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6771361341b18d75028a5c4f",
+              "alias": "prolog-17-12-stephan",
+              "name": "В то́йже день па́мять преподо́бного и присновоспомина́емаго испове́дник Дании́ла нарече́ннаго Стефа́на",
+              "description": "Житийное описание преподобного Даниила (в схиме Стефана) исповедника н 17 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 171,
+              "dneslovId": "3876",
+              "updatedAt": "2025-01-15T15:34:14.922Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6771e9b8b89910e1e4ff7e9a",
+              "alias": "prolog-17-12-o-daniile-proroce-vila-sokrusi",
+              "name": "В то́йже день сло́во о Дании́ле проро́це, ка́ко Ви́ла бо́га вавило́нскаго сокруши́, и зми́я умертви́, и второ́е в ров вве́ржен спасе́ся",
+              "description": "Слово о Данииле пророке, как сокрушил вавилонского бога Вила и убил змея, и второй раз, в ров брошен, спасся на 17 декабря",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 172,
+              "dneslovId": "8795",
+              "updatedAt": "2024-12-30T00:32:42.579Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-30",
+              "lectionaryWeek": 31
+            },
+            "cite": null,
+            "description": "Иак. 50",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f63e",
+              "source": "apostle",
+              "bookSlug": "iakova",
+              "number": 50,
+              "variant": null,
+              "label": "Иак. 50",
+              "ranges": [
+                {
+                  "chapterFrom": 1,
+                  "verseFrom": 1,
+                  "chapterTo": 1,
+                  "verseTo": 18
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82061b0ee48daf61f4a8b6",
+              "textName": "Иакова",
+              "textAlias": "biblia-cs-iakova-56",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82061b0ee48daf61f4a8b7",
+                  "chapter": 1,
+                  "verse": 1,
+                  "content": "[Заⷱ҇ 50] І҆а́кѡвъ, бг҃ꙋ и҆ гдⷭ҇ꙋ і҆и҃сꙋ хрⷭ҇тꙋ̀ ра́бъ, ѻ҆бѣмана́десѧте колѣ́нома, и҆̀же въ разсѣ́ѧнїи, ра́доватисѧ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8b8",
+                  "chapter": 1,
+                  "verse": 2,
+                  "content": "Всѧ́кꙋ ра́дость и҆мѣ́йте, бра́тїе моѧ̑, є҆гда̀ во и҆скꙋшє́нїѧ впа́даете разли̑чна,"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8b9",
+                  "chapter": 1,
+                  "verse": 3,
+                  "content": "вѣ́дѧще, ꙗ҆́кѡ и҆скꙋше́нїе ва́шеѧ вѣ́ры содѣ́ловаетъ терпѣ́нїе:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8ba",
+                  "chapter": 1,
+                  "verse": 4,
+                  "content": "терпѣ́нїе же дѣ́ло соверше́нно да и҆́мать, ꙗ҆́кѡ да бꙋ́дете соверше́нни и҆ всецѣ́ли, ни въ че́мже лише́ни."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8bb",
+                  "chapter": 1,
+                  "verse": 5,
+                  "content": "А҆́ще же кто̀ ѿ ва́съ лише́нъ є҆́сть премꙋ́дрости, да про́ситъ ѿ даю́щагѡ бг҃а всѣ̑мъ нелицепрїе́мнѣ и҆ не поноша́ющагѡ, и҆ да́стсѧ є҆мꙋ̀."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8bc",
+                  "chapter": 1,
+                  "verse": 6,
+                  "content": "Да про́ситъ же вѣ́рою, ничто́же сꙋмнѧ́сѧ: сꙋмнѧ́йсѧ бо ᲂу҆подо́бисѧ волне́нїю морско́мꙋ, вѣ̑тры возмета́емꙋ и҆ развѣва́емꙋ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8bd",
+                  "chapter": 1,
+                  "verse": 7,
+                  "content": "Да не мни́тъ бо человѣ́къ ѡ҆́нъ, ꙗ҆́кѡ прїи́метъ что̀ ѿ бг҃а."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8be",
+                  "chapter": 1,
+                  "verse": 8,
+                  "content": "Мꙋ́жъ двоедꙋ́шенъ неꙋстро́енъ во всѣ́хъ пꙋте́хъ свои́хъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8bf",
+                  "chapter": 1,
+                  "verse": 9,
+                  "content": "Да хва́литсѧ же бра́тъ смире́нный въ высотѣ̀ свое́й,"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c0",
+                  "chapter": 1,
+                  "verse": 10,
+                  "content": "бога́тый же во смире́нїи свое́мъ, занѐ ꙗ҆́коже цвѣ́тъ травны́й мимои́детъ:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c1",
+                  "chapter": 1,
+                  "verse": 11,
+                  "content": "возсїѧ́ бо со́лнце со зно́емъ, и҆ и҆зсꙋшѝ травꙋ̀, и҆ цвѣ́тъ є҆ѧ̀ ѿпадѐ, и҆ благолѣ́пїе лица̀ є҆ѧ̀ поги́бе: си́це и҆ бога́тый въ хожде́нїи свое́мъ ᲂу҆вѧда́етъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c2",
+                  "chapter": 1,
+                  "verse": 12,
+                  "content": "Бл҃же́нъ мꙋ́жъ, и҆́же претерпи́тъ и҆скꙋше́нїе: занѐ и҆скꙋ́сенъ бы́въ, прїи́метъ вѣне́цъ жи́зни, є҆го́же ѡ҆бѣща̀ бг҃ъ лю́бѧщымъ є҆го̀."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c3",
+                  "chapter": 1,
+                  "verse": 13,
+                  "content": "Никто́же и҆скꙋша́емь да глаго́летъ, ꙗ҆́кѡ ѿ бг҃а и҆скꙋша́емь є҆́смь: бг҃ъ бо нѣ́сть и҆скꙋси́тель ѕлы̑мъ {и҆скꙋша́емь ѕлы́ми}, не и҆скꙋша́етъ же то́й никого́же,"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c4",
+                  "chapter": 1,
+                  "verse": 14,
+                  "content": "кі́йждо же и҆скꙋша́етсѧ, ѿ своеѧ̀ по́хоти влеко́мь и҆ прельща́емь:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c5",
+                  "chapter": 1,
+                  "verse": 15,
+                  "content": "та́же по́хоть заче́нши ражда́етъ грѣ́хъ, грѣ́хъ же содѣ́ѧнъ ражда́етъ сме́рть."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c6",
+                  "chapter": 1,
+                  "verse": 16,
+                  "content": "Не льсти́тесѧ, бра́тїе моѧ̑ возлю́бленнаѧ:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c7",
+                  "chapter": 1,
+                  "verse": 17,
+                  "content": "всѧ́ко даѧ́нїе бл҃го и҆ всѧ́къ да́ръ соверше́нъ свы́ше є҆́сть, сходѧ́й ѿ ѻ҆ц҃а̀ свѣ́тѡвъ, ᲂу҆ негѡ́же нѣ́сть премѣне́нїе, и҆лѝ преложе́нїѧ стѣ́нь."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8c8",
+                  "chapter": 1,
+                  "verse": 18,
+                  "content": "Восхотѣ́въ бо породѝ на́съ сло́вомъ и҆́стины, во є҆́же бы́ти на́мъ нача́токъ нѣ́кїй созда́нїємъ є҆гѡ̀."
+                }
+              ]
+            }
+          },
+          {
+            "readingAssignment": {
+              "kind": "saint",
+              "date": "2026-12-30",
+              "title": "Святаго пророка Даниила, и святых триех отроков: Анании, Азарии и Мисаила",
+              "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/tipikon/48#48_4_17",
+              "memories": [
+                {
+                  "id": "mineya-12-17-1",
+                  "title": "Свята́го проро́ка Дании́ла"
+                },
+                {
+                  "id": "mineya-12-17-1-2",
+                  "title": "святы́х трие́х отроко́в Ана́нии, Аза́рии и Мисаи́ла"
+                }
+              ]
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "apostle",
+              "bookSlug": "evreyam",
+              "number": 330,
+              "variant": null,
+              "label": "Евр 330",
+              "ranges": [
+                {
+                  "chapterFrom": 11,
+                  "chapterTo": 12,
+                  "verseFrom": 33,
+                  "verseTo": 2
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82069f0ee48daf61f4b269",
+              "textName": "К Евреям",
+              "textAlias": "biblia-cs-evreyam-76",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82069f0ee48daf61f4b35b",
+                  "chapter": 11,
+                  "verse": 33,
+                  "content": "[Заⷱ҇ 330] и҆̀же вѣ́рою побѣди́ша ца̑рствїѧ, содѣ́ѧша пра́вдꙋ, полꙋчи́ша ѡ҆бѣтова̑нїѧ, загради́ша ᲂу҆ста̀ львѡ́въ,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b35c",
+                  "chapter": 11,
+                  "verse": 34,
+                  "content": "ᲂу҆гаси́ша си́лꙋ ѻ҆́гненнꙋю, и҆збѣго́ша ѻ҆́стреѧ меча̀, возмого́ша ѿ не́мощи, бы́ша крѣ́пцы во бране́хъ, ѡ҆брати́ша въ бѣ́гство полкѝ чꙋжди́хъ:"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b35d",
+                  "chapter": 11,
+                  "verse": 35,
+                  "content": "прїѧ́ша жєны̀ ѿ воскресе́нїѧ ме́ртвыхъ свои́хъ: и҆ні́и же и҆збїе́ни бы́ша, не прїе́мше и҆збавле́нїѧ, да лꙋ́чшее воскрⷭ҇нїе ᲂу҆лꙋча́тъ:"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b35e",
+                  "chapter": 11,
+                  "verse": 36,
+                  "content": "дрꙋзі́и же рꙋга́нїемъ и҆ ра́нами и҆скꙋше́нїе прїѧ́ша, є҆ще́ же и҆ ᲂу҆́зами и҆ темни́цею,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b35f",
+                  "chapter": 11,
+                  "verse": 37,
+                  "content": "ка́менїемъ побїе́ни бы́ша, претре́ни бы́ша, и҆скꙋше́ни бы́ша, ᲂу҆бі́йствомъ меча̀ ᲂу҆мро́ша, проидо́ша въ ми́лѡтехъ (и҆) въ ко́зїѧхъ ко́жахъ, лише́ни, скорбѧ́ще, ѡ҆ѕло́блени:"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b360",
+                  "chapter": 11,
+                  "verse": 38,
+                  "content": "и҆́хже не бѣ̀ досто́инъ (ве́сь) мі́ръ, въ пꙋсты́нехъ скита́ющесѧ и҆ въ гора́хъ и҆ въ верте́пахъ и҆ въ про́пастехъ земны́хъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b361",
+                  "chapter": 11,
+                  "verse": 39,
+                  "content": "И҆ сі́и всѝ послꙋ́шествани бы́вше вѣ́рою, не прїѧ́ша ѡ҆бѣтова́нїѧ,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b362",
+                  "chapter": 11,
+                  "verse": 40,
+                  "content": "бг҃ꙋ лꙋ́чшее что̀ ѡ҆ на́съ предзрѣ́вшꙋ, да не без̾ на́съ соверше́нство прїи́мꙋтъ."
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b363",
+                  "chapter": 12,
+                  "verse": 1,
+                  "content": "[Заⷱ҇ 331] Тѣ́мже ᲂу҆̀бо и҆ мы̀, толи́къ и҆мꙋ́ще ѡ҆блежа́щь на́съ ѡ҆́блакъ свидѣ́телей, го́рдость всѧ́кꙋ {бре́мѧ всѧ́ко} ѿло́жше и҆ ᲂу҆до́бь ѡ҆бстоѧ́тельный грѣ́хъ, терпѣ́нїемъ да тече́мъ на предлежа́щїй на́мъ по́двигъ,"
+                },
+                {
+                  "id": "6a82069f0ee48daf61f4b364",
+                  "chapter": 12,
+                  "verse": 2,
+                  "content": "взира́юще на нача́льника вѣ́ры и҆ соверши́телѧ і҆и҃са, и҆́же вмѣ́стѡ предлежа́щїѧ є҆мꙋ̀ ра́дости претерпѣ̀ крⷭ҇тъ, ѡ҆ срамотѣ̀ неради́въ, ѡ҆деснꙋ́ю же прⷭ҇то́ла бж҃їѧ сѣ́де."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-30",
+              "lectionaryWeek": 30
+            },
+            "cite": null,
+            "description": "Мк. 36",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f51c",
+              "source": "gospel",
+              "bookSlug": "marka",
+              "number": 36,
+              "variant": null,
+              "label": "Мк. 36",
+              "ranges": [
+                {
+                  "chapterFrom": 8,
+                  "verseFrom": 30,
+                  "chapterTo": 8,
+                  "verseTo": 34
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205cd0ee48daf61f49a30",
+              "textName": "От Марка",
+              "textAlias": "biblia-cs-marka-52",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205cd0ee48daf61f49b6b",
+                  "chapter": 8,
+                  "verse": 30,
+                  "content": "[Заⷱ҇ 36] И҆ запретѝ и҆̀мъ, да никомꙋ́же глаго́лютъ ѡ҆ не́мъ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b6c",
+                  "chapter": 8,
+                  "verse": 31,
+                  "content": "И҆ нача́тъ ᲂу҆чи́ти и҆̀хъ, ꙗ҆́кѡ подоба́етъ сн҃ꙋ чл҃вѣ́ческомꙋ мно́гѡ пострада́ти, и҆ и҆скꙋше́нꙋ бы́ти ѿ ста́рєцъ и҆ а҆рхїерє́й и҆ кни̑жникъ, и҆ ᲂу҆бїе́нꙋ бы́ти, и҆ въ тре́тїй де́нь воскрⷭ҇нꙋти."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b6d",
+                  "chapter": 8,
+                  "verse": 32,
+                  "content": "И҆ не ѡ҆бинꙋ́ѧсѧ сло́во гл҃аше. И҆ прїе́мь є҆го̀ пе́тръ, нача́тъ прети́ти є҆мꙋ̀."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b6e",
+                  "chapter": 8,
+                  "verse": 33,
+                  "content": "Ѻ҆́нъ же ѡ҆бра́щьсѧ и҆ воззрѣ́въ на ᲂу҆чн҃кѝ своѧ̑, запретѝ петро́ви, гл҃ѧ: и҆дѝ за мно́ю, сатано̀: ꙗ҆́кѡ не мы́слиши, ꙗ҆̀же (сꙋ́ть) бж҃їѧ, но ꙗ҆̀же человѣ́чєска."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b6f",
+                  "chapter": 8,
+                  "verse": 34,
+                  "content": "И҆ призва́въ наро́ды со ᲂу҆чн҃ки̑ свои́ми, речѐ и҆̀мъ: [Заⷱ҇ 37] и҆́же хо́щетъ по мнѣ̀ и҆тѝ, да ѿве́ржетсѧ себє̀, и҆ во́зметъ кре́стъ сво́й, и҆ по мнѣ̀ грѧде́тъ:"
+                }
+              ]
+            }
+          },
+          {
+            "readingAssignment": {
+              "kind": "saint",
+              "date": "2026-12-30",
+              "title": "Святаго пророка Даниила:",
+              "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/evangelie-bogosluzhebnoe-grazhdanskim-shriftom-s-udarenijami/",
+              "memories": [
+                {
+                  "id": "mineya-12-17-1",
+                  "title": "Свята́го проро́ка Дании́ла"
+                },
+                {
+                  "id": "mineya-12-17-1-2",
+                  "title": "святы́х трие́х отроко́в Ана́нии, Аза́рии и Мисаи́ла"
+                }
+              ]
+            },
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": null,
+              "source": "gospel",
+              "bookSlug": "luki",
+              "number": 62,
+              "variant": null,
+              "label": "Лк 62",
+              "ranges": [
+                {
+                  "chapterFrom": 11,
+                  "chapterTo": 12,
+                  "verseFrom": 47,
+                  "verseTo": 1
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205e30ee48daf61f49cd7",
+              "textName": "От Луки",
+              "textAlias": "biblia-cs-luki-53",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205e30ee48daf61f49f06",
+                  "chapter": 11,
+                  "verse": 47,
+                  "content": "[Заⷱ҇ 62] Го́ре ва́мъ, ꙗ҆́кѡ зи́ждете гро́бы прⷪ҇рѡ́къ, ѻ҆тцы́ же ва́ши и҆зби́ша и҆̀хъ:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f07",
+                  "chapter": 11,
+                  "verse": 48,
+                  "content": "ᲂу҆̀бо свидѣ́тельствꙋете и҆ соблаговолитѐ дѣлѡ́мъ ѻ҆тє́цъ ва́шихъ: ꙗ҆́кѡ ті́и ᲂу҆́бѡ и҆зби́ша и҆̀хъ, вы́ же зи́ждете и҆́хъ гро́бы."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f08",
+                  "chapter": 11,
+                  "verse": 49,
+                  "content": "Сегѡ̀ ра́ди и҆ премⷣрость бж҃їѧ речѐ: послю̀ въ ни́хъ {къ ни̑мъ} прⷪ҇ро́ки и҆ а҆пⷭ҇лы, и҆ ѿ ни́хъ ᲂу҆бїю́тъ и҆ и҆зженꙋ́тъ:"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f09",
+                  "chapter": 11,
+                  "verse": 50,
+                  "content": "да взы́щетсѧ кро́вь всѣ́хъ прⷪ҇рѡ́къ, пролива́емаѧ ѿ сложе́нїѧ мі́ра, ѿ ро́да сегѡ̀,"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f0a",
+                  "chapter": 11,
+                  "verse": 51,
+                  "content": "ѿ кро́ве а҆́велѧ да́же до кро́ве заха́рїи, поги́бшагѡ междꙋ̀ ѻ҆лтаре́мъ и҆ хра́момъ: є҆́й, гл҃ю ва́мъ, взы́щетсѧ ѿ ро́да сегѡ̀."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f0b",
+                  "chapter": 11,
+                  "verse": 52,
+                  "content": "Го́ре ва́мъ зако́нникѡмъ, ꙗ҆́кѡ взѧ́сте клю́чь разꙋмѣ́нїѧ: са́ми не внидо́сте, и҆ входѧ́щымъ возбрани́сте."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f0c",
+                  "chapter": 11,
+                  "verse": 53,
+                  "content": "Гл҃ющꙋ же є҆мꙋ̀ сїѧ̑ къ ни̑мъ, нача́ша кни́жницы и҆ фарїсе́є бѣ́днѣ {ѕѣлѡ̀} гнѣ́ватисѧ на́нь и҆ преста́ти {вопроша́ти} є҆го̀ ѡ҆ мно́зѣ,"
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f0d",
+                  "chapter": 11,
+                  "verse": 54,
+                  "content": "ла́юще є҆го̀ {навѣ́тꙋюще на́нь}, и҆́щꙋще ᲂу҆лови́ти нѣ́что ѿ ᲂу҆́стъ є҆гѡ̀, да на́нь возглаго́лютъ."
+                },
+                {
+                  "id": "6a8205e30ee48daf61f49f0e",
+                  "chapter": 12,
+                  "verse": 1,
+                  "content": "Ѡ҆ ни́хже {междꙋ̀ тѣ́мъ} собра́вшымсѧ тьма́мъ наро́да, ꙗ҆́кѡ попира́ти дрꙋ́гъ дрꙋ́га, нача́тъ гл҃ати ᲂу҆чн҃кѡ́мъ свои̑мъ пе́рвѣе: внемли́те себѣ̀ ѿ ква́са фарїсе́йска, є҆́же є҆́сть лицемѣ́рїе."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.651Z"
+  }
+}
