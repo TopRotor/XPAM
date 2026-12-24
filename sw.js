@@ -7,7 +7,7 @@
 // ============================================================
 
 // Версия приложения
-const APP_VERSION = 'v2.0.0-preview';
+const APP_VERSION = 'v2.0.1-preview';
 
 // Имя кэша
 const CACHE_NAME = `xpam-${APP_VERSION}`;
