@@ -7,7 +7,7 @@
 // ============================================================
 
 // Версия приложения
-const APP_VERSION = 'v2.0.1-preview';
+const APP_VERSION = 'v2.0.1-prayers';
 
 // Имя кэша
 const CACHE_NAME = `xpam-${APP_VERSION}`;
@@ -48,7 +48,8 @@ const CORE_ASSETS = [
   './data/clergy.json',
   './data/patron.json',
   './data/hierarchy.json',
-  './data/news/2026/index.json'
+  './data/news/2026/index.json',
+  ...['utrennie','na-son','ko-prichashcheniyu','blagodarstvennye',...Array.from({length:20},(_,i)=>'psaltir-kafizma-'+(i+1))].map(k=>'./data/liturgical/prayers/'+k+'.json')
 ];
 
 // Статические ресурсы
