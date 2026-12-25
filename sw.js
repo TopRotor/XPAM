@@ -7,7 +7,7 @@
 // ============================================================
 
 // Версия приложения
-const APP_VERSION = 'v2.0.3-prayer-svg';
+const APP_VERSION = 'v2.0.4';
 
 // Имя кэша
 const CACHE_NAME = `xpam-${APP_VERSION}`;
@@ -45,6 +45,7 @@ const CORE_ASSETS = [
 
   './data/history.json',
   './data/announcements.json',
+  './images/announcements/christmas-2027.webp',
   './data/clergy.json',
   './data/patron.json',
   './data/hierarchy.json',
