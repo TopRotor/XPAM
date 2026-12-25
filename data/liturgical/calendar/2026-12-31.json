@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-31",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-18",
+  "movable": {
+    "week": 31,
+    "day": 4,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfcae",
+      "name": "Святаго мученика Севастиана и дружины его.",
+      "sign": "HALLELUJAH",
+      "signConditional": true
+    },
+    "secondary": []
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc345",
+    "alias": null,
+    "name": "Четверток тридцать первой седмицы по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 4,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "kathisma1",
+        "title": "По первой кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Отрывки 110–111",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "de1e08d61d7b8c3443b52dc6",
+              "alias": "tolkovoe-evangelie-ot-luki-chtenie-110-111",
+              "name": "Толковое Евангелие от Луки · отрывки 110–111",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6a830695bf9411b8a617d148",
+              "bookIndex": null,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.601Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song3",
+        "title": "По третьей песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6afe1eb1c5e3fd3fe4b0629f",
+              "alias": "tolkovyy-apostol-pavlovy-082",
+              "name": "Послание к Ефесянам — чтение 82",
+              "description": "Рядовое чтение Толкового Апостола · Еф. 5:1–5:19 · Завершающее зачало 229",
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "63e0a18f61c39059532d1f2e",
+              "bookIndex": 1203,
+              "dneslovId": null,
+              "updatedAt": "2026-11-18T21:54:53.086Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6588623f11efc39875d3fb21",
+              "alias": "prolog-12-18-sevastian",
+              "name": "Ме́сяца того́же, в 18. Память свята́го му́ченика Севастиа́на и и́же с ним: Зои́с, Тракели́на, Никостра́та, Кла́вдия, Ка́стора, Тиву́ртия, Касту́ла, Маркели́на, Ма́рка",
+              "description": "Страдание мученика Севастиана и дружины его: Зоиса, Тракелина, Никострата, Клавдия, Костора, Тивуртия, Кастула, Маркелина и Макра на 18 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 180,
+              "dneslovId": "6018",
+              "updatedAt": "2024-12-30T12:43:03.320Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6772968fb89910e1e4ff7e9c",
+              "alias": "prolog-18-12-flor",
+              "name": "В то́йже день преподо́бнаго отца́ на́шего Фло́ра епи́скопа Ами́йскаго",
+              "description": "Житийное описание преподобного Флора Амийского на 18 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 181,
+              "dneslovId": "8331",
+              "updatedAt": "2024-12-30T12:49:09.781Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "67729a62b89910e1e4ff7ea0",
+              "alias": "prolog-18-12-mihail",
+              "name": "В то́йже день па́мять преподо́бнаго отца́ на́шего и испове́дника Михаи́ла Сигге́ла",
+              "description": "Житийное описание преподобного Михаила сиггела исповедника на 18 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 182,
+              "dneslovId": "4590",
+              "updatedAt": "2025-01-15T15:36:56.761Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-31",
+              "lectionaryWeek": 31
+            },
+            "cite": null,
+            "description": "Иак. 51",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f63f",
+              "source": "apostle",
+              "bookSlug": "iakova",
+              "number": 51,
+              "variant": null,
+              "label": "Иак. 51",
+              "ranges": [
+                {
+                  "chapterFrom": 1,
+                  "verseFrom": 19,
+                  "chapterTo": 1,
+                  "verseTo": 27
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82061b0ee48daf61f4a8b6",
+              "textName": "Иакова",
+              "textAlias": "biblia-cs-iakova-56",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82061b0ee48daf61f4a8c9",
+                  "chapter": 1,
+                  "verse": 19,
+                  "content": "[Заⷱ҇ 51] Тѣ́мже, бра́тїе моѧ̑ возлю́бленнаѧ, да бꙋ́детъ всѧ́къ человѣ́къ ско́ръ ᲂу҆слы́шати, (и҆) ко́сенъ глаго́лати, ко́сенъ во гнѣ́въ,"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8ca",
+                  "chapter": 1,
+                  "verse": 20,
+                  "content": "гнѣ́въ бо мꙋ́жа пра́вды бж҃їѧ не содѣ́ловаетъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8cb",
+                  "chapter": 1,
+                  "verse": 21,
+                  "content": "Сегѡ̀ ра́ди ѿло́жше всѧ́кꙋ скве́рнꙋ и҆ и҆збы́токъ ѕло́бы, въ кро́тости прїими́те всажде́нное сло́во, могꙋ́щее спⷭ҇тѝ дꙋ́шы ва́шѧ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8cc",
+                  "chapter": 1,
+                  "verse": 22,
+                  "content": "Быва́йте же творцы̀ сло́ва, а҆ не то́чїю слы́шатєли, прельща́юще себѐ самѣ́хъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8cd",
+                  "chapter": 1,
+                  "verse": 23,
+                  "content": "Занѐ а҆́ще кто̀ є҆́сть слы́шатель сло́ва, а҆ не творе́цъ, таковы́й ᲂу҆подо́бисѧ мꙋ́жꙋ смотрѧ́ющꙋ лицѐ бытїѧ̀ своегѡ̀ въ зерца́лѣ:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8ce",
+                  "chapter": 1,
+                  "verse": 24,
+                  "content": "ᲂу҆смотри́ бо себѐ и҆ ѿи́де, и҆ а҆́бїе забы̀, како́въ бѣ̀."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8cf",
+                  "chapter": 1,
+                  "verse": 25,
+                  "content": "Прини́кїй же въ зако́нъ соверше́нъ свобо́ды, и҆ пребы́въ, се́й не слы́шатель забы́тливъ бы́въ, но творе́цъ дѣ́ла, се́й бл҃же́нъ въ дѣ́ланїи свое́мъ бꙋ́детъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d0",
+                  "chapter": 1,
+                  "verse": 26,
+                  "content": "А҆́ще кто̀ мни́тсѧ вѣ́ренъ бы́ти въ ва́съ, и҆ не ѡ҆бꙋздова́етъ ѧ҆зы́ка своегѡ̀, но льсти́тъ се́рдце своѐ, сегѡ̀ сꙋ́етна (є҆́сть) вѣ́ра."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d1",
+                  "chapter": 1,
+                  "verse": 27,
+                  "content": "Вѣ́ра бо чтⷭ҇а̀ и҆ нескве́рна пред̾ бг҃омъ и҆ ѻ҆ц҃е́мъ сїѧ̀ є҆́сть, є҆́же посѣща́ти си́рыхъ и҆ вдови́цъ въ ско́рбехъ и҆́хъ, (и҆) нескве́рна себѐ блюстѝ ѿ мі́ра."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2026-12-31",
+              "lectionaryWeek": 30
+            },
+            "cite": null,
+            "description": "Мк. 39",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f51f",
+              "source": "gospel",
+              "bookSlug": "marka",
+              "number": 39,
+              "variant": null,
+              "label": "Мк. 39",
+              "ranges": [
+                {
+                  "chapterFrom": 9,
+                  "verseFrom": 10,
+                  "chapterTo": 9,
+                  "verseTo": 16
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205cd0ee48daf61f49a30",
+              "textName": "От Марка",
+              "textAlias": "biblia-cs-marka-52",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205cd0ee48daf61f49b7d",
+                  "chapter": 9,
+                  "verse": 10,
+                  "content": "[Заⷱ҇ 39] И҆ сло́во ᲂу҆держа́ша въ себѣ̀, стѧза́ющесѧ, что̀ є҆́сть, є҆́же и҆з̾ ме́ртвыхъ воскрⷭ҇нꙋти."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b7e",
+                  "chapter": 9,
+                  "verse": 11,
+                  "content": "И҆ вопроша́хꙋ є҆го̀ глаго́люще: ка́кѡ глаго́лютъ кни́жницы, ꙗ҆́кѡ и҆лїѝ подоба́етъ прїитѝ пре́жде;"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b7f",
+                  "chapter": 9,
+                  "verse": 12,
+                  "content": "Ѻ҆́нъ же ѿвѣща́въ речѐ и҆̀мъ: и҆лїа̀ ᲂу҆́бѡ прише́дъ пре́жде, ᲂу҆стро́итъ всѧ̑: и҆ ка́кѡ є҆́сть пи́сано ѡ҆ сн҃ѣ чл҃вѣ́честѣмъ, да мно́гѡ постра́ждетъ и҆ ᲂу҆ничиже́нъ бꙋ́детъ:"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b80",
+                  "chapter": 9,
+                  "verse": 13,
+                  "content": "но гл҃ю ва́мъ, ꙗ҆́кѡ и҆ и҆лїа̀ прїи́де, и҆ сотвори́ша є҆мꙋ̀, є҆ли̑ка хотѣ́ша, ꙗ҆́коже є҆́сть пи́сано ѡ҆ не́мъ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b81",
+                  "chapter": 9,
+                  "verse": 14,
+                  "content": "И҆ прише́дъ ко ᲂу҆чн҃кѡ́мъ, ви́дѣ наро́дъ мно́гъ ѡ҆ ни́хъ {ѡ҆́крестъ и҆́хъ} и҆ кни́жники стѧза́ющѧсѧ съ ни́ми."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b82",
+                  "chapter": 9,
+                  "verse": 15,
+                  "content": "И҆ а҆́бїе ве́сь наро́дъ ви́дѣвъ є҆го̀ ᲂу҆жасе́сѧ, и҆ прири́щꙋще цѣлова́хꙋ є҆го̀."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b83",
+                  "chapter": 9,
+                  "verse": 16,
+                  "content": "И҆ вопросѝ кни́жники: что̀ стѧза́етесѧ къ себѣ̀ {съ ни́ми};"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.651Z"
+  }
+}

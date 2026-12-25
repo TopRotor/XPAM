@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-31",
   "churchDate": {
     "month": 12,
-    "day": 11
+    "day": 18
   },
   "weekday": "chetverg",
   "weekdayLabel": "четверг",
   "dayVariant": "sedmichny",
   "pascha": "2026-04-12",
-  "paschaOffset": 256,
-  "tone": 4,
+  "paschaOffset": 263,
+  "tone": 5,
   "triod": null,
   "triodLabel": null,
   "postWeek": null,
   "memories": [
     {
-      "memoryId": "mineya-12-11-1",
-      "label": "Преподо́бнаго отца́ на́шего Дании́ла Сто́лпника",
+      "memoryId": "mineya-12-18-1",
+      "label": "Свята́го му́ченика Севастиа́на и дружи́ны его́",
       "book": "menaion"
     }
   ],
@@ -27,7 +27,7 @@
       "sign": "bez-znaka",
       "dayVariant": "sedmichny",
       "feast": null,
-      "why": "Типикон, месяцеслов 11 декабря. Церковное Око, 623:9–16.",
+      "why": "Типикон, месяцеслов 18 декабря. Церковное Око, 646:4–20 и общий субботний чин.",
       "mark": "ustav-default",
       "markLabel": "полагается",
       "citationVerified": true,
@@ -167,8 +167,8 @@
       ],
       "stoyaniya": [
         {
-          "key": "2026-12-23:vecher",
-          "civil": "2026-12-23",
+          "key": "2026-12-30:vecher",
+          "civil": "2026-12-30",
           "part": "vecher",
           "partLabel": "вечером",
           "services": [
@@ -198,8 +198,8 @@
           ]
         },
         {
-          "key": "2026-12-24:utro",
-          "civil": "2026-12-24",
+          "key": "2026-12-31:utro",
+          "civil": "2026-12-31",
           "part": "utro",
           "partLabel": "утром",
           "services": [
@@ -289,12 +289,12 @@
       ]
     },
     {
-      "key": "synodal-daniel-stylite-alleluia",
-      "label": "Даниилу Столпнику с «Аллилуиа»",
+      "key": "synodal-december-martyrs-alleluia",
+      "label": "Служба мученикам с «Аллилуиа»",
       "sign": "alliluinaya",
       "dayVariant": "sedmichny",
       "feast": null,
-      "why": "Типикон, месяцеслов 11 декабря.",
+      "why": "Типикон, месяцеслов 18–19 декабря.",
       "mark": "ustav-allowed",
       "markLabel": "допускаемо уставом",
       "citationVerified": true,
@@ -434,8 +434,8 @@
       ],
       "stoyaniya": [
         {
-          "key": "2026-12-23:vecher",
-          "civil": "2026-12-23",
+          "key": "2026-12-30:vecher",
+          "civil": "2026-12-30",
           "part": "vecher",
           "partLabel": "вечером",
           "services": [
@@ -465,8 +465,8 @@
           ]
         },
         {
-          "key": "2026-12-24:utro",
-          "civil": "2026-12-24",
+          "key": "2026-12-31:utro",
+          "civil": "2026-12-31",
           "part": "utro",
           "partLabel": "утром",
           "services": [
