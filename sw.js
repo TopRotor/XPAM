@@ -7,7 +7,7 @@
 // ============================================================
 
 // Версия приложения
-const APP_VERSION = 'v2.0.1-prayers';
+const APP_VERSION = 'v2.0.3-prayer-svg';
 
 // Имя кэша
 const CACHE_NAME = `xpam-${APP_VERSION}`;
