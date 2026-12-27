@@ -1,0 +1,428 @@
+{
+  "date": "2027-01-01",
+  "readingUstav": "jerusalem/rus-synodal",
+  "churchDate": "2026-12-19",
+  "movable": {
+    "week": 31,
+    "day": 5,
+    "type": "first"
+  },
+  "memories": {
+    "primary": {
+      "id": "6a83279a13bc0a5b12dcfcaf",
+      "name": "Святаго мученика Вонифатиа.",
+      "sign": "NO_SIGN",
+      "signConditional": false
+    },
+    "secondary": []
+  },
+  "day": {
+    "id": "6a82c03872d17d808d7dc346",
+    "alias": null,
+    "name": "Пяток тридцать первой седмицы по Пятидесятнице",
+    "paschal": false,
+    "monthIndex": null,
+    "weekIndex": 5,
+    "week": null,
+    "month": null,
+    "readings": [
+      {
+        "slot": "kathisma1",
+        "title": "По первой кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Отрывок 112",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "8cbc096854fcd58154bd11a4",
+              "alias": "tolkovoe-evangelie-ot-luki-112",
+              "name": "Отрывок 112 — «Глаголаше же и притчю къ нимъ»",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6a830695bf9411b8a617d148",
+              "bookIndex": 112,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.308Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "kathisma2",
+        "title": "По второй кафизме",
+        "items": [
+          {
+            "cite": null,
+            "description": "Статьи 12.3",
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "54edee9c757e3dab1579d488",
+              "alias": "margarit-statija-12-3",
+              "name": "Тогожде на иудея слово шестое · статья 3",
+              "description": null,
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "6992d190b9df99cbe01f6174",
+              "bookIndex": null,
+              "dneslovId": null,
+              "updatedAt": "2026-11-29T20:37:43.650Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song3",
+        "title": "По третьей песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6afe1eb1c5e3fd3fe4b062a0",
+              "alias": "tolkovyy-apostol-pavlovy-083",
+              "name": "Послание к Ефесянам — чтение 83",
+              "description": "Рядовое чтение Толкового Апостола · Еф. 5:20–6:9 · Завершающее зачало 232",
+              "author": null,
+              "translator": null,
+              "type": "Interpretation",
+              "contentType": null,
+              "readiness": "texted",
+              "bookId": "63e0a18f61c39059532d1f2e",
+              "bookIndex": 1204,
+              "dneslovId": null,
+              "updatedAt": "2026-11-18T21:54:53.086Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "song6",
+        "title": "По шестой песни",
+        "items": [
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "659028e079b286ae95884318",
+              "alias": "prolog-12-19-vonifatij",
+              "name": "Ме́сяца того́же, в 19. Память свята́го му́ченика Вонифа́тия",
+              "description": "Житийное описание мученика Вонифатия Тарсийского на 19 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 190,
+              "dneslovId": "5185",
+              "updatedAt": "2024-12-15T22:19:12.148Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "67729ca9b89910e1e4ff7ea2",
+              "alias": "prolog-19-12-ilia-prov-aris",
+              "name": "В то́йже день святы́х му́ченик, Илии́, и Про́ва, А́риса",
+              "description": "Житийное описание святых мучеников Илии, Ирова и Ариса на 19 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 191,
+              "dneslovId": "4590",
+              "updatedAt": "2024-12-30T13:15:08.206Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "67729df1b89910e1e4ff7ea5",
+              "alias": "prolog-19-12-polyevkt-timothey",
+              "name": "В то́йже день святы́х му́ченик Полие́вкта и Тимофе́я",
+              "description": "Житийное описание святых мучеников Полиевкта и Тимофея на 19 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Historic",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 192,
+              "dneslovId": "8796",
+              "updatedAt": "2024-12-30T13:20:45.295Z"
+            },
+            "pericope": null
+          },
+          {
+            "cite": null,
+            "description": null,
+            "statia": null,
+            "paschal": false,
+            "text": {
+              "id": "6591330179b286ae9588431f",
+              "alias": "prolog-12-19-o-pokajanii",
+              "name": "В то́йже день сло́во о покая́нии",
+              "description": "Слово о покаянии на 19 декабря в прологе",
+              "author": null,
+              "translator": null,
+              "type": "Teaching",
+              "contentType": null,
+              "readiness": "ready",
+              "bookId": "6546b5343fcacc9e6edcaf58",
+              "bookIndex": 191,
+              "dneslovId": null,
+              "updatedAt": "2023-12-31T09:24:23.786Z"
+            },
+            "pericope": null
+          }
+        ]
+      },
+      {
+        "slot": "apostleLiturgy",
+        "title": "Апостол на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2027-01-01",
+              "lectionaryWeek": 31
+            },
+            "cite": null,
+            "description": "Иак. 52",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f640",
+              "source": "apostle",
+              "bookSlug": "iakova",
+              "number": 52,
+              "variant": null,
+              "label": "Иак. 52",
+              "ranges": [
+                {
+                  "chapterFrom": 2,
+                  "verseFrom": 1,
+                  "chapterTo": 2,
+                  "verseTo": 13
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a82061b0ee48daf61f4a8b6",
+              "textName": "Иакова",
+              "textAlias": "biblia-cs-iakova-56",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a82061b0ee48daf61f4a8d2",
+                  "chapter": 2,
+                  "verse": 1,
+                  "content": "[Заⷱ҇ 52] Бра́тїе моѧ̑, не на лица̑ зрѧ́ще и҆мѣ́йте вѣ́рꙋ гдⷭ҇а на́шегѡ і҆и҃са хрⷭ҇та̀ сла́вы."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d3",
+                  "chapter": 2,
+                  "verse": 2,
+                  "content": "А҆́ще бо вни́детъ въ со́нмище ва́ше мꙋ́жъ, зла́тъ пе́рстень носѧ̀, въ ри́зѣ свѣ́тлѣ, вни́детъ же и҆ ни́щь въ хꙋ́дѣ ѡ҆де́жди,"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d4",
+                  "chapter": 2,
+                  "verse": 3,
+                  "content": "и҆ воззритѐ на носѧ́щаго ри́зꙋ свѣ́тлꙋ, и҆ рече́те є҆мꙋ̀: ты̀ сѧ́ди здѣ̀ до́брѣ: и҆ ни́щемꙋ рече́те: ты̀ ста́ни та́мѡ, и҆лѝ сѧ́ди здѣ̀ на подно́жїи мое́мъ:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d5",
+                  "chapter": 2,
+                  "verse": 4,
+                  "content": "и҆ не разсмотри́сте въ себѣ̀, и҆ бы́сте сꙋдїи̑ помышле́нїй ѕлы́хъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d6",
+                  "chapter": 2,
+                  "verse": 5,
+                  "content": "Слы́шите, бра́тїе моѧ̑ возлю́бленнаѧ, не бг҃ъ ли и҆збра̀ ни́щыѧ мі́ра сегѡ̀ бога̑ты въ вѣ́рѣ и҆ наслѣ́дники црⷭ҇твїѧ, є҆́же ѡ҆бѣща̀ лю́бѧщымъ є҆го̀;"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d7",
+                  "chapter": 2,
+                  "verse": 6,
+                  "content": "вы́ же ᲂу҆кори́сте ни́щаго. Не бога́тїи ли наси́лꙋютъ ва́мъ, и҆ ті́и влекꙋ́тъ вы̀ на сꙋди̑ща;"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d8",
+                  "chapter": 2,
+                  "verse": 7,
+                  "content": "не ті́и ли хꙋ́лѧтъ до́брое и҆́мѧ нарече́нное на ва́съ;"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8d9",
+                  "chapter": 2,
+                  "verse": 8,
+                  "content": "А҆́ще ᲂу҆́бѡ зако́нъ соверша́ете ца́рскїй, по писа́нїю: возлю́биши и҆́скреннѧго своего̀ ꙗ҆́коже себѐ сама́го, до́брѣ творитѐ:"
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8da",
+                  "chapter": 2,
+                  "verse": 9,
+                  "content": "а҆́ще же на лица̑ зритѐ, то̀ грѣ́хъ содѣва́ете, ѡ҆блича́еми ѿ зако́на ꙗ҆́коже престꙋ̑пницы."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8db",
+                  "chapter": 2,
+                  "verse": 10,
+                  "content": "И҆́же бо ве́сь зако́нъ соблюде́тъ, согрѣши́тъ же во є҆ди́нѣмъ, бы́сть всѣ́мъ пови́ненъ."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8dc",
+                  "chapter": 2,
+                  "verse": 11,
+                  "content": "Рекі́й бо: не прелюбы̀ сотвори́ши, ре́клъ є҆́сть и҆: не ᲂу҆бїе́ши. А҆́ще же не прелюбы̀ сотвори́ши, ᲂу҆бїе́ши же, бы́лъ є҆сѝ престꙋ́пникъ зако́на."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8dd",
+                  "chapter": 2,
+                  "verse": 12,
+                  "content": "Та́кѡ глаго́лите и҆ та́кѡ твори́те, ꙗ҆́кѡ зако́номъ свобо́днымъ и҆мꙋ́щїи сꙋ́дъ прїѧ́ти."
+                },
+                {
+                  "id": "6a82061b0ee48daf61f4a8de",
+                  "chapter": 2,
+                  "verse": 13,
+                  "content": "Сꙋ́дъ бо без̾ ми́лости не сотво́ршемꙋ ми́лости: и҆ хва́литсѧ ми́лость на сꙋдѣ̀."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "slot": "gospelLiturgy",
+        "title": "Евангелие на Литургии",
+        "items": [
+          {
+            "readingAssignment": {
+              "kind": "regular",
+              "date": "2027-01-01",
+              "lectionaryWeek": 30
+            },
+            "cite": null,
+            "description": "Мк. 41",
+            "statia": null,
+            "paschal": false,
+            "text": null,
+            "pericope": {
+              "id": "6a820cb93f7812bfa7c4f521",
+              "source": "gospel",
+              "bookSlug": "marka",
+              "number": 41,
+              "variant": null,
+              "label": "Мк. 41",
+              "ranges": [
+                {
+                  "chapterFrom": 9,
+                  "verseFrom": 33,
+                  "chapterTo": 9,
+                  "verseTo": 41
+                }
+              ],
+              "versification": "sla-lxx",
+              "occasions": [],
+              "textId": "6a8205cd0ee48daf61f49a30",
+              "textName": "От Марка",
+              "textAlias": "biblia-cs-marka-52",
+              "requestedLang": "cs",
+              "resolvedLang": "cs",
+              "verses": [
+                {
+                  "id": "6a8205cd0ee48daf61f49b94",
+                  "chapter": 9,
+                  "verse": 33,
+                  "content": "[Заⷱ҇ 41] И҆ прїи́де въ капернаꙋ́мъ: и҆ въ домꙋ̀ бы́въ, вопроша́ше и҆̀хъ: что̀ на пꙋтѝ въ себѣ̀ помышлѧ́сте;"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b95",
+                  "chapter": 9,
+                  "verse": 34,
+                  "content": "Ѻ҆ни́ же молча́хꙋ: дрꙋ́гъ ко дрꙋ́гꙋ бо стѧза́шасѧ на пꙋтѝ, кто̀ (є҆́сть) бо́лїй."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b96",
+                  "chapter": 9,
+                  "verse": 35,
+                  "content": "И҆ сѣ́дъ пригласѝ ѻ҆бана́десѧте и҆ гл҃а и҆̀мъ: а҆́ще кто̀ хо́щетъ ста́рѣй бы́ти, да бꙋ́детъ всѣ́хъ ме́ньшїй и҆ всѣ́мъ слꙋга̀."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b97",
+                  "chapter": 9,
+                  "verse": 36,
+                  "content": "И҆ прїи́мь ѻ҆троча̀, поста́ви є҆̀ посредѣ̀ и҆́хъ: и҆ ѡ҆б̾е́мь є҆̀, речѐ и҆̀мъ:"
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b98",
+                  "chapter": 9,
+                  "verse": 37,
+                  "content": "и҆́же а҆́ще є҆ди́но таковы́хъ ѻ҆троча́тъ прїи́метъ во и҆́мѧ моѐ, менѐ прїе́млетъ: и҆ и҆́же менѐ прїе́млетъ, не менѐ прїе́млетъ, но посла́вшаго мѧ̀."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b99",
+                  "chapter": 9,
+                  "verse": 38,
+                  "content": "Ѿвѣща̀ є҆мꙋ̀ і҆ѡа́ннъ, глаго́лѧ: ᲂу҆чт҃лю, ви́дѣхомъ нѣ́коего и҆́менемъ твои́мъ и҆згонѧ́ща бѣ́сы, и҆́же не хо́дитъ по на́съ: и҆ возбрани́хомъ є҆мꙋ̀, ꙗ҆́кѡ не послѣ́дꙋетъ на́мъ."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b9a",
+                  "chapter": 9,
+                  "verse": 39,
+                  "content": "І҆и҃съ же речѐ: не брани́те є҆мꙋ̀: никто́же бо є҆́сть, и҆́же сотвори́тъ си́лꙋ ѡ҆ и҆́мени мое́мъ, и҆ возмо́жетъ вско́рѣ ѕлосло́вити мѧ̀."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b9b",
+                  "chapter": 9,
+                  "verse": 40,
+                  "content": "И҆́же бо нѣ́сть на вы̀, по ва́съ є҆́сть."
+                },
+                {
+                  "id": "6a8205cd0ee48daf61f49b9c",
+                  "chapter": 9,
+                  "verse": 41,
+                  "content": "И҆́же бо а҆́ще напои́тъ вы̀ ча́шею воды̀ во и҆́мѧ моѐ, ꙗ҆́кѡ хрⷭ҇тѡ́вы є҆стѐ, а҆ми́нь гл҃ю ва́мъ, не погꙋби́тъ мзды̀ своеѧ̀."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-08-17T08:03:04.651Z"
+  }
+}
