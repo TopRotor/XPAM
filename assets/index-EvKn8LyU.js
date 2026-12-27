@@ -108,7 +108,7 @@
                 <h1 data-fit-title>Храм Георгия<br>Победоносца</h1>
                 <p class="hero-lead">Место молитвы, духовной поддержки и встречи с Богом</p>
                 <div class="hero-location">⌖ Московская область · пгт Монино</div>
-                <div class="hero-actions"><a class="pill-button" href="#about">Познакомиться с храмом <span>→</span></a><a class="pill-button pill-button--ghost" href="#readings">Помолиться <span>›</span></a></div>
+                <div class="hero-actions"><a class="pill-button" href="#about">Познакомиться с храмом <span>→</span></a><a class="pill-button pill-button--ghost" href="#readings">Молитвы <span>›</span></a></div>
 
                 ${u?`
                 <aside class="hero-service" aria-live="polite">
